@@ -260,7 +260,7 @@ def get_matches():
     raise RuntimeError("Unable to fetch PPV catalog: " + " | ".join(errors))
 
 def generate_playlist():
-    now = datetime.utcnow().strftime("%Y-%m-%d %H:%M UTC")
+    now = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
     playlist = f"""#EXTM3U
 #PLAYLIST: PPV Sports Live
 # Auto-generated: {now}

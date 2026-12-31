@@ -5,7 +5,7 @@ Auto-updated sports M3U playlist from ppv.st
 ## 📺 Playlist URL
 
 ```
-https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/playlist.m3u
+https://raw.githubusercontent.com/Aarmotay/sports-playlist/main/playlist.m3u
 ```
 
 ## ✨ Features
@@ -39,6 +39,10 @@ Run locally:
 pip install requests
 python generate.py
 ```
+
+The generator needs Node.js and the pinned resolver files that the GitHub Actions
+workflow downloads into `.ppv-resolver`. Copy the "Download pinned PPV
+EmbedIndia resolver" step from `.github/workflows/main.yml` before the local run.
 
 ## ⏱️ Update Schedule
 
