@@ -11,10 +11,13 @@ https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/playlist.m3u
 ## ✨ Features
 
 - 📺 Events loaded from the PPV catalog API
-- 🎯 Only direct HLS URLs are included; embed-only sources are skipped
+- 🎯 Current/upcoming embed events are resolved through PPV's EmbedIndia player flow
+- 🔗 Direct HLS URLs are written to the playlist for IPTV playback testing
 - 🚫 Ad-free streams only
 - 🔄 Auto-updates every 30 minutes
 - 📱 Works with any IPTV player
+
+The workflow extracts expiring HLS URLs from current/upcoming event embeds every 30 minutes. It does not proxy or rewrite media segments; playback compatibility depends on the IPTV player's support for the upstream stream format and headers.
 
 ## 🏅 Sports Categories
 

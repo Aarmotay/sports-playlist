@@ -1,5 +1,12 @@
 import requests
-from datetime import datetime
+import json
+import os
+import re
+import subprocess
+import time
+from datetime import datetime, timezone
+from pathlib import Path
+from urllib.parse import urlparse
 
 API_BASES = (
     "https://api.ppv.st/api",
@@ -25,6 +32,9 @@ AD_DOMAINS = [
     "tracking", "pixel", "banner", "popup", "ads.", "/ads/",
     "adserver", "adnetwork", "advertisement",
 ]
+EMBED_HOSTS = {"taifood-blog.asia", "embedindia.st", "embedindia.com"}
+MAX_EMBED_EVENTS = 16
+MAX_EMBEDS_PER_EVENT = 2
 
 def is_ad_url(url):
     """Check if URL is an ad"""
@@ -41,46 +51,163 @@ def get_poster_url(poster):
         return f"https://ppv.st{poster}"
     return f"https://ppv.st/api/images/proxy/{poster}"
 
+def direct_hls_url(source):
+    if not isinstance(source, dict):
+        return None
+    value = source.get("m3u8")
+    source_type = source.get("type") or source.get("source_type")
+    if not value and source_type == "playlist":
+        value = source.get("data") or source.get("url")
+    if (
+        isinstance(value, str)
+        and value.startswith(("http://", "https://"))
+        and ".m3u8" in value.lower()
+        and not is_ad_url(value)
+    ):
+        return value
+    return None
+
+def event_sources(event):
+    if not isinstance(event, dict):
+        return []
+    sources = [event]
+    for key in ("sources", "substreams"):
+        children = event.get(key, [])
+        if isinstance(children, list):
+            sources.extend(source for source in children if isinstance(source, dict))
+    return sources
+
 def extract_hls_sources(event):
     """Return direct HLS URLs exposed on an event or its source entries."""
+    hls_sources = []
+    seen_urls = set()
+    for source in event_sources(event):
+        value = direct_hls_url(source)
+        if not value or value in seen_urls:
+            continue
+        seen_urls.add(value)
+        label = (
+            source.get("name")
+            or source.get("source_tag")
+            or source.get("tag")
+            or source.get("label")
+        )
+        hls_sources.append((label, value, source.get("referer")))
+    return hls_sources
+
+def extract_embed_sources(event):
+    """Return EmbedIndia iframe URLs that need runtime resolution."""
     if not isinstance(event, dict):
         return []
 
-    candidates = [(event.get("name"), event.get("m3u8"), event.get("referer"))]
-    for key in ("sources", "substreams"):
-        sources = event.get(key, [])
-        if not isinstance(sources, list):
-            continue
-        for source in sources:
-            if not isinstance(source, dict):
-                continue
-            value = source.get("m3u8")
-            source_type = source.get("type") or source.get("source_type")
-            if not value and source_type == "playlist":
-                value = source.get("data") or source.get("url")
-            label = (
-                source.get("name")
-                or source.get("source_tag")
-                or source.get("tag")
-                or source.get("label")
-            )
-            candidates.append((label, value, source.get("referer")))
-
-    hls_sources = []
+    embeds = []
     seen_urls = set()
-    for label, value, referer in candidates:
-        if (
-            not isinstance(value, str)
-            or not value.startswith(("http://", "https://"))
-            or ".m3u8" not in value.lower()
-            or is_ad_url(value)
-            or value in seen_urls
-        ):
+    for source in event_sources(event):
+        if direct_hls_url(source):
             continue
-        seen_urls.add(value)
-        hls_sources.append((label, value, referer))
+        embed_url = source.get("iframe")
+        if not isinstance(embed_url, str) or embed_url in seen_urls:
+            continue
+        seen_urls.add(embed_url)
+        label = (
+            source.get("name")
+            or source.get("source_tag")
+            or source.get("tag")
+            or event.get("name")
+        )
+        embeds.append((label, embed_url))
+    return embeds
 
-    return hls_sources
+def resolve_embed(embed_url):
+    """Run the pinned EmbedIndia WASM bridge and extract its configured HLS URL."""
+    try:
+        parsed = urlparse(embed_url)
+    except ValueError:
+        return None
+    if parsed.scheme not in ("http", "https") or parsed.hostname not in EMBED_HOSTS:
+        print(f"  Skipping unsupported embed host: {parsed.hostname or 'invalid URL'}")
+        return None
+
+    match = re.search(r"/embed(?:-noads)?/(?:admin/)?([^/?#]+)", parsed.path)
+    if not match:
+        print("  Skipping embed URL without a recognized player path")
+        return None
+
+    resolver_script = Path(
+        os.environ.get(
+            "PPV_RESOLVER_SCRIPT",
+            ".ppv-resolver/src/providers/run_gasm_india.js",
+        )
+    )
+    if not resolver_script.is_file():
+        print(f"  Resolver script not found: {resolver_script}")
+        return None
+
+    preload = Path(__file__).parent / "ci/ppv_resolver/capture_native_fetch.cjs"
+    env = os.environ.copy()
+    require_option = f"--require={preload.resolve()}"
+    env["NODE_OPTIONS"] = " ".join(
+        part for part in (env.get("NODE_OPTIONS", ""), require_option) if part
+    )
+    referer = f"{parsed.scheme}://{parsed.netloc}/"
+    try:
+        result = subprocess.run(
+            [
+                "node",
+                str(resolver_script),
+                match.group(1),
+                referer,
+                "EMPTY",
+                embed_url,
+            ],
+            capture_output=True,
+            text=True,
+            timeout=25,
+            env=env,
+            check=False,
+        )
+    except (OSError, subprocess.TimeoutExpired) as error:
+        print(f"  Embed resolver failed: {error}")
+        return None
+
+    if result.returncode != 0:
+        detail = " ".join(result.stderr.split())[-300:]
+        print(f"  Embed resolver exited {result.returncode}: {detail}")
+        return None
+
+    match = re.search(r'"file":\s*"(https?://[^"]+\.m3u8[^"]*)"', result.stdout)
+    if not match:
+        print("  Embed resolver returned no HLS playlist")
+        return None
+    try:
+        hls_url = json.loads(f'"{match.group(1)}"')
+    except ValueError:
+        print("  Embed resolver returned an invalid HLS URL")
+        return None
+
+    if is_ad_url(hls_url):
+        return None
+    hls_host = urlparse(hls_url).hostname or ""
+    stream_referer = (
+        "https://embedindia.st/"
+        if any(domain in hls_host for domain in ("indianservers.st", "embedindia.st"))
+        or "taifood" in parsed.hostname
+        else referer
+    )
+    return hls_url, stream_referer
+
+def is_current_or_soon(event, now):
+    always_live = event.get("always_live") in (True, 1, "1")
+    if always_live or event.get("tag") == "24/7 channel":
+        return True
+    try:
+        starts_at = int(event.get("starts_at") or 0)
+        ends_at = int(event.get("ends_at") or 0)
+    except (TypeError, ValueError):
+        return False
+    if starts_at <= 0:
+        return True
+    return starts_at <= now + 12 * 60 * 60 and (ends_at == 0 or ends_at >= now - 60 * 60)
 
 def get_matches():
     """Fetch and flatten the provider's category-grouped catalog."""
@@ -164,13 +291,38 @@ def generate_playlist():
 
     print(f"\n📊 Total unique matches: {len(unique_matches)}")
     print("=" * 50)
-    print("Fetching streams...")
+    print("Resolving playable streams...")
+    now_epoch = int(time.time())
+    resolver_events = [
+        match for match in unique_matches if is_current_or_soon(match, now_epoch)
+    ]
+    resolver_events.sort(
+        key=lambda event: (
+            0 if event.get("always_live") in (True, 1, "1") else 1,
+            int(event.get("starts_at") or 0),
+        )
+    )
+    resolver_events = resolver_events[:MAX_EMBED_EVENTS]
+    print(
+        f"Attempting EmbedIndia resolution for up to {len(resolver_events)} "
+        f"current/upcoming events"
+    )
 
+    resolver_event_ids = {match.get("id") for match in resolver_events}
     for match in unique_matches:
         title = match.get("name", "Live Match")
         category = match.get("category", "sports").upper()
         poster = get_poster_url(match.get("poster", ""))
         hls_sources = extract_hls_sources(match)
+        if match.get("id") in resolver_event_ids:
+            embeds = extract_embed_sources(match)[:MAX_EMBEDS_PER_EVENT]
+            for label, embed_url in embeds:
+                print(f"  Resolving {title} [{label or 'Main'}]")
+                resolved = resolve_embed(embed_url)
+                if resolved:
+                    hls_url, referer = resolved
+                    hls_sources.append((label, hls_url, referer))
+
         for label, hls_url, referer in hls_sources:
             if hls_url in seen_urls:
                 continue
