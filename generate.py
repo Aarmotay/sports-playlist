@@ -41,24 +41,46 @@ def get_poster_url(poster):
         return f"https://ppv.st{poster}"
     return f"https://ppv.st/api/images/proxy/{poster}"
 
-def extract_hls_url(event):
-    """Return only direct HLS URLs exposed by the catalog API."""
+def extract_hls_sources(event):
+    """Return direct HLS URLs exposed on an event or its source entries."""
     if not isinstance(event, dict):
-        return None
+        return []
 
-    candidates = [event.get("m3u8")]
-    sources = event.get("sources", [])
-    if not isinstance(sources, list):
-        sources = []
-    for source in sources:
-        if isinstance(source, dict) and source.get("type") == "playlist":
-            candidates.append(source.get("data") or source.get("url"))
+    candidates = [(event.get("name"), event.get("m3u8"), event.get("referer"))]
+    for key in ("sources", "substreams"):
+        sources = event.get(key, [])
+        if not isinstance(sources, list):
+            continue
+        for source in sources:
+            if not isinstance(source, dict):
+                continue
+            value = source.get("m3u8")
+            source_type = source.get("type") or source.get("source_type")
+            if not value and source_type == "playlist":
+                value = source.get("data") or source.get("url")
+            label = (
+                source.get("name")
+                or source.get("source_tag")
+                or source.get("tag")
+                or source.get("label")
+            )
+            candidates.append((label, value, source.get("referer")))
 
-    for value in candidates:
-        if isinstance(value, str) and ".m3u8" in value and not is_ad_url(value):
-            return value
+    hls_sources = []
+    seen_urls = set()
+    for label, value, referer in candidates:
+        if (
+            not isinstance(value, str)
+            or not value.startswith(("http://", "https://"))
+            or ".m3u8" not in value.lower()
+            or is_ad_url(value)
+            or value in seen_urls
+        ):
+            continue
+        seen_urls.add(value)
+        hls_sources.append((label, value, referer))
 
-    return None
+    return hls_sources
 
 def get_matches():
     """Fetch and flatten the provider's category-grouped catalog."""
@@ -148,19 +170,23 @@ def generate_playlist():
         title = match.get("name", "Live Match")
         category = match.get("category", "sports").upper()
         poster = get_poster_url(match.get("poster", ""))
-        hls_url = extract_hls_url(match)
-        if not hls_url or hls_url in seen_urls:
-            continue
+        hls_sources = extract_hls_sources(match)
+        for label, hls_url, referer in hls_sources:
+            if hls_url in seen_urls:
+                continue
 
-        seen_urls.add(hls_url)
-        playlist += (
-            f'#EXTINF:-1 tvg-logo="{poster}" group-title="{category}", {title}\n'
-            f'#EXTVLCOPT:http-user-agent={HEADERS["User-Agent"]}\n'
-            f'#EXTVLCOPT:http-referrer={HEADERS["Referer"]}\n'
-            f"{hls_url}\n\n"
-        )
-        total_matches += 1
-        total_channels += 1
+            seen_urls.add(hls_url)
+            channel_name = f"{title} [{label}]" if label and len(hls_sources) > 1 else title
+            playlist += (
+                f'#EXTINF:-1 tvg-logo="{poster}" group-title="{category}", {channel_name}\n'
+                f'#EXTVLCOPT:http-user-agent={HEADERS["User-Agent"]}\n'
+                f'#EXTVLCOPT:http-referrer={referer or HEADERS["Referer"]}\n'
+                f"{hls_url}\n\n"
+            )
+            total_channels += 1
+
+        if hls_sources:
+            total_matches += 1
 
     if total_channels == 0:
         raise RuntimeError(
