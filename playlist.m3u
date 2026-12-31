@@ -1,151 +1,381 @@
 #EXTM3U
 #PLAYLIST: PPV Sports Live
-# Auto-generated: 2026-12-31 22:03 UTC
+# Auto-generated: 2026-12-31 22:56 UTC
 # Source: ppv.st
 # Ad-free playlist
 
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/5ed7ea60fe8e3842203b0741187f0fd7-thumbnail.jpg" group-title="AMERICAN FOOTBALL", NFL Network [NFL Network]
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/5ed7ea60fe8e3842203b0741187f0fd7-thumbnail.jpg" group-title="AMERICAN FOOTBALL", NFL Network [HD | NFL Network (ESPN)]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://embedindia.st/
-https://vishnu.indianservers.st/secure/lMKovKZnILMGXoxEmzcilPRSvgVtKHQx/0/1798840946/NFLN/index.m3u8
+https://vishnu.indianservers.st/secure/UcDCMgTAlFVavIGWDwxSgKSwOGmaYbCc/0/1798844175/NFLN/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/5ed7ea60fe8e3842203b0741187f0fd7-thumbnail.jpg" group-title="AMERICAN FOOTBALL", NFL Network [NFL Network]
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/5ed7ea60fe8e3842203b0741187f0fd7-thumbnail.jpg" group-title="AMERICAN FOOTBALL", NFL Network [SD | NFL Network (ESPN)]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://embedindia.st/
-https://vishnu.indianservers.st/secure/NsNHLOIighHsuDhqZlSPGCrLWBvIzuQT/0/1798840976/NFLN_540p/index.m3u8
+https://netanyahu.indianservers.st/secure/kIsWFYFahIORmHHMXROFCOuRzYJwlSfj/0/1798844146/NFLN_540p/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/514cf8272ec290889a5ce6fd299fb9c8-thumbnail.jpg" group-title="AUSTRALIAN FOOTBALL", Fox Footy [Fox Footy]
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/de3bc5ac179040b03824d06d518b110d-thumbnail.jpg" group-title="AMERICAN FOOTBALL", SMU Mustangs at UCLA Bruins [HD | CBS]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://embedindia.st/
-https://bharat.indianservers.st/secure/qbzomtIlzNDNeLAIfIDOgZFIXAoizkyc/0/1798840939/foxfooty/index.m3u8
+https://netanyahu.indianservers.st/secure/HuzDbWQDrpebgXmBJmtZrHbxDVviudkD/1798732800/1798765200/CBS/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/514cf8272ec290889a5ce6fd299fb9c8-thumbnail.jpg" group-title="AUSTRALIAN FOOTBALL", Fox Footy [Fox Footy]
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/de3bc5ac179040b03824d06d518b110d-thumbnail.jpg" group-title="AMERICAN FOOTBALL", SMU Mustangs at UCLA Bruins [SD | CBS]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://embedindia.st/
-https://bharat.indianservers.st/secure/cLaJAiPHpUOgWdCuQlbpmGvaaoDYpOte/0/1798840994/foxfooty_540p/index.m3u8
+https://netanyahu.indianservers.st/secure/isOuaROuuMcguPaPyKuPZNHKxQcVGLxl/1798732800/1798765200/CBS_540p/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/2e3cba2a94ae6af4b958675e73fe91e9-thumbnail.jpg" group-title="CRICKET", Willow [Willow]
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/5124b847da3aa0ae2f227fbf7dac42d4-thumbnail.jpg" group-title="AMERICAN FOOTBALL", USC Trojans at Ole Miss Rebels [HD | ESPN]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://embedindia.st/
-https://bharat.indianservers.st/secure/VhdGySBAVWgvyanRnPBIRWXAGHUvhdDj/0/1798840943/streamed-willow/index.m3u8
+https://netanyahu.indianservers.st/secure/FafDvwoZfQaFKiaCcQpSDRuPdPgTMxRR/1798739100/1798771500/ESPN/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/2e3cba2a94ae6af4b958675e73fe91e9-thumbnail.jpg" group-title="CRICKET", Willow [Willow]
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/5124b847da3aa0ae2f227fbf7dac42d4-thumbnail.jpg" group-title="AMERICAN FOOTBALL", USC Trojans at Ole Miss Rebels [SD | ESPN]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://embedindia.st/
-https://bharat.indianservers.st/secure/VvsByRZDDriulNBJNeYdRIfTRCGyNRKz/0/1798840976/streamed-willow_540p/index.m3u8
+https://netanyahu.indianservers.st/secure/FXwOBZMkIbRwNQCEYTSiREiSSolpDVPP/1798739100/1798771500/ESPN_540p/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/5dfe2fc8e56d59add47afb0f6e996e55-thumbnail.jpg" group-title="CRICKET", Fox Cricket [Fox Cricket]
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/b354291da918994380b5e3e35898d39c-thumbnail.jpg" group-title="AMERICAN FOOTBALL", Baylor Bears at Missouri Tigers [HD | ESPN]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://embedindia.st/
-https://bharat.indianservers.st/secure/HtBWlpnEiLMqctbCKOsdGVkZDPWDTuCE/0/1798840997/foxcricket/index.m3u8
+https://p19-oec-eu-common-no.indianservers.st/secure/mBdfsDXlCheBcMUwcnwccAMyliBWxXCt/1798752600/1798785000/ESPN/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/5dfe2fc8e56d59add47afb0f6e996e55-thumbnail.jpg" group-title="CRICKET", Fox Cricket [Fox Cricket]
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/b354291da918994380b5e3e35898d39c-thumbnail.jpg" group-title="AMERICAN FOOTBALL", Baylor Bears at Missouri Tigers [SD | ESPN]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://embedindia.st/
-https://p16-common-sign.indianservers.st/secure/TScaeRheznRzeupvQNhhWUMZxTHGjAdM/0/1798840998/foxcricket_540p/index.m3u8
+https://p19-oec-eu-common-no.indianservers.st/secure/OurkXuDWEhFnEhyeTPItfEXdmeSQgyUj/1798752600/1798785000/ESPN_540p/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/4a70bb8cf331b8ab0299fd836b56e2ed-thumbnail.jpg" group-title="ICE HOCKEY", NHL Network [NHL Network]
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/ee5dfed5167389888f0b7377f86f8f69-thumbnail.jpg" group-title="AMERICAN FOOTBALL", Baltimore Ravens at Cincinnati Bengals [HD | Prime Video]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://embedindia.st/
-https://p16-common-sign.indianservers.st/secure/NiNiMwsHAuIPeYdzbtOONMgDzSjpktKY/0/1798840997/NHLN/index.m3u8
+https://p19-oec-eu-common-no.indianservers.st/secure/HGQormecxqtGBurHTDnsYgEvrOMjZqIv/1798755300/1798787700/skyespnnz/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/4a70bb8cf331b8ab0299fd836b56e2ed-thumbnail.jpg" group-title="ICE HOCKEY", NHL Network [NHL Network]
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/ee5dfed5167389888f0b7377f86f8f69-thumbnail.jpg" group-title="AMERICAN FOOTBALL", Baltimore Ravens at Cincinnati Bengals [SD | Prime Video]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://embedindia.st/
-https://p16-common-sign.indianservers.st/secure/pxFcWnBGijbkgYktYVjvWIlKeUgEoher/0/1798840963/NHLN_540p/index.m3u8
+https://p19-oec-eu-common-no.indianservers.st/secure/EBwUpNJoVFtMgmwLaLggBfcnvDTkyTZk/1798755300/1798787700/skyespnnz_540p/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/5ec4933f4ae6363e151dfe5c75ad24e3-thumbnail.jpg" group-title="RUGBY", Fox League [Fox League]
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/514cf8272ec290889a5ce6fd299fb9c8-thumbnail.jpg" group-title="AUSTRALIAN FOOTBALL", Fox Footy [HD | Kayo]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://embedindia.st/
-https://p16-common-sign.indianservers.st/secure/zHhjPJCaHRfcLPlRGRjdpatRLsrUgajt/0/1798841000/foxleague/index.m3u8
+https://p19-oec-eu-common-no.indianservers.st/secure/lVBTAmjFufWzuQMRdYmNgRClNlhOkgaL/0/1798844145/foxfooty/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/5ec4933f4ae6363e151dfe5c75ad24e3-thumbnail.jpg" group-title="RUGBY", Fox League [Fox League]
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/514cf8272ec290889a5ce6fd299fb9c8-thumbnail.jpg" group-title="AUSTRALIAN FOOTBALL", Fox Footy [SD | Kayo]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://embedindia.st/
-https://p16-common-sign.indianservers.st/secure/JtJoBLcvlLoLVpwRHWMtrcRMOlGuAFFZ/0/1798841000/foxleague_540p/index.m3u8
+https://p19-oec-general-useast5.indianservers.st/secure/sUNkLakBShUcmRIYarIqzUjHXJmZfOFC/0/1798844203/foxfooty_540p/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/cdab425a6142f35617238cfe7a753d18-thumbnail.jpg" group-title="TENNIS", Tennis Channel [Tennis Channel]
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/2a41b9eec2d643241638af5b3c5c4897-thumbnail.jpg" group-title="BASKETBALL", Milwaukee Bucks vs. Atlanta Hawks [HD | Home]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://embedindia.st/
-https://p19-oec-general-useast5.indianservers.st/secure/VBFBIrifTMXEPZJPlmHXNKHjSeCKmiyK/0/1798840946/tennis/index.m3u8
+https://p19-oec-general-useast5.indianservers.st/secure/YBRYsQJUveyHeeahPOtjptZHoSvycDuT/1798736400/1798765200/nba_atlantahawks/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/cdab425a6142f35617238cfe7a753d18-thumbnail.jpg" group-title="TENNIS", Tennis Channel [Tennis Channel]
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/2a41b9eec2d643241638af5b3c5c4897-thumbnail.jpg" group-title="BASKETBALL", Milwaukee Bucks vs. Atlanta Hawks [SD | Home]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://embedindia.st/
-https://p19-oec-general-useast5.indianservers.st/secure/ieuFcUMqmpYJfBafKvsAgSmTbLUqczRz/0/1798841004/tennis_540p/index.m3u8
+https://p19-oec-general-useast5.indianservers.st/secure/MDkROsIWaaqBYgZxmqzldGUIfwufrPEL/1798736400/1798765200/nba_atlantahawks_540p/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://thumbs.poocloud.in/southpark/preview.jpg" group-title="24/7 STREAMS", 24/7 South Park [24/7 South Park]
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/fb13ddea00e3b31b22f2f000290d2a17-thumbnail.jpg" group-title="BASKETBALL", LA Clippers vs. Cleveland Cavaliers [HD | Home]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://embedindia.st/
-https://p19-oec-general-useast5.indianservers.st/secure/sBxdINihOPAVaRhofvmDTsRmpBKOyGWN/0/1798840951/southpark/index.m3u8
+https://p19-oec-general-useast5.indianservers.st/secure/lJxwnLqZpZXjrlsEYfamFcMQZsraFcZa/1798736400/1798765200/nba_clevelandcavaliers/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://thumbs.poocloud.in/southpark/preview.jpg" group-title="24/7 STREAMS", 24/7 South Park [24/7 South Park]
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/fb13ddea00e3b31b22f2f000290d2a17-thumbnail.jpg" group-title="BASKETBALL", LA Clippers vs. Cleveland Cavaliers [SD | Home]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://embedindia.st/
-https://p19-oec-general-useast5.indianservers.st/secure/AewZNTaOMCHFtyyOymPArNhmJWQcBUig/0/1798841006/southpark_540p/index.m3u8
+https://p19-oec-general-useast5.indianservers.st/secure/uIrAQxeSMOvSarqRgRFvBugjJpZZWcyv/1798736400/1798765200/nba_clevelandcavaliers_540p/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/213d77252211e1926309f43b38263a4f-thumbnail.jpg" group-title="24/7 STREAMS", 24/7 COWS [24/7 COWS]
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/a166d6a1d1194cfae35f52aa3343752e-thumbnail.jpg" group-title="BASKETBALL", Orlando Magic vs. Indiana Pacers [HD | Home]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://embedindia.st/
-https://p19-oec-general-useast5.indianservers.st/secure/KPLudrbcUVxrJepKOgiPZNySsnjQCktP/0/1798841006/cows/index.m3u8
+https://p19-oec-general-useast5.indianservers.st/secure/vEryZdUWTLKfZVxOQqEwYlDdORSIkJLt/1798736400/1798765200/nba_indianapacers/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/213d77252211e1926309f43b38263a4f-thumbnail.jpg" group-title="24/7 STREAMS", 24/7 COWS [24/7 COWS]
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/a166d6a1d1194cfae35f52aa3343752e-thumbnail.jpg" group-title="BASKETBALL", Orlando Magic vs. Indiana Pacers [SD | Home]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://embedindia.st/
-https://p19-oec-eu-common-no.indianservers.st/secure/qJPSziGoSxFOHJHwMpvhJuGWMAzjWvwT/0/1798841007/cows_540p/index.m3u8
+https://p19-common-sign.indianservers.st/secure/bAjccVbGuBJyzPSFhbkDFMxsASfgaBOi/1798736400/1798765200/nba_indianapacers_540p/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://thumbs.poocloud.in/familyguy/preview.jpg" group-title="24/7 STREAMS", 24/7 Family Guy [24/7 Family Guy]
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/1647eea0d9fb22cf04c96ee88d07f215-thumbnail.jpg" group-title="BASKETBALL", Denver Nuggets vs. Minnesota Timberwolves [HD | Prime Video]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://embedindia.st/
-https://p19-oec-eu-common-no.indianservers.st/secure/tEVBDrGirIRqgNgxhHIarKrjVjoMvbny/0/1798841008/familyguy/index.m3u8
+https://p19-common-sign.indianservers.st/secure/enRZcHUfbRODZaTxHhiMUwxWPZcKXGAa/1798740000/1798768800/nba_minnesotatimberwolves_national/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://thumbs.poocloud.in/familyguy/preview.jpg" group-title="24/7 STREAMS", 24/7 Family Guy [24/7 Family Guy]
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/1647eea0d9fb22cf04c96ee88d07f215-thumbnail.jpg" group-title="BASKETBALL", Denver Nuggets vs. Minnesota Timberwolves [SD | Prime Video]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://embedindia.st/
-https://p19-oec-eu-common-no.indianservers.st/secure/OODDrqjCJdjunQxyEdRNnYyMxAInHGWj/0/1798841008/familyguy_540p/index.m3u8
+https://p19-common-sign.indianservers.st/secure/aAtOtiEpMGKflWnlUktjDYjJXdztZrgF/1798740000/1798768800/nba_minnesotatimberwolves_national_540p/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://thumbs.poocloud.in/thesimpsons/preview.jpg" group-title="24/7 STREAMS", 24/7 The Simpsons [24/7 The Simpsons]
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/ab28692d12509ff8fe4523b0ce516f7a-thumbnail.jpg" group-title="BASKETBALL", Brooklyn Nets vs. Sacramento Kings [HD | Home]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://embedindia.st/
-https://p19-oec-eu-common-no.indianservers.st/secure/dWMHVfbQkxjtSNdmxAlxWsJRyGzsLwpp/0/1798840954/thesimpsons/index.m3u8
+https://p19-common-sign.indianservers.st/secure/YSqCHJsZnZGAlrflkQxpecSVXMDJoaqL/1798747200/1798776000/nba_sacramentokings/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://thumbs.poocloud.in/thesimpsons/preview.jpg" group-title="24/7 STREAMS", 24/7 The Simpsons [24/7 The Simpsons]
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/ab28692d12509ff8fe4523b0ce516f7a-thumbnail.jpg" group-title="BASKETBALL", Brooklyn Nets vs. Sacramento Kings [SD | Home]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://embedindia.st/
-https://p19-oec-eu-common-no.indianservers.st/secure/jEAUtVXUhSdWIQzNRTLcUyIpUEzlUtCV/0/1798841011/thesimpsons_540p/index.m3u8
+https://p19-common-sign.indianservers.st/secure/MyhJQHeGRGHdussmgNFxDVgbAmdaOboY/1798747200/1798776000/nba_sacramentokings_540p/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/f8e24d78314ed44b137c90cbf50b1c1d-thumbnail.jpg" group-title="24/7 STREAMS", 24/7 SpongeBob Squarepants [24/7 SpongeBob Squarepants]
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/6c3ac49157a0751a52c7110b0f4a79bd-thumbnail.jpg" group-title="BASKETBALL", UConn Huskies at Butler Bulldogs [HD | FS1]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://embedindia.st/
-https://p19-oec-eu-common-no.indianservers.st/secure/hdeBJcYPsmFyyfiRtVLUmHWdyMfbYsSn/0/1798840955/spongebob/index.m3u8
+https://p19-common-sign.indianservers.st/secure/wgakcofYEwwSZIaNdGFkARpfwsEsgwmE/1798750800/1798779600/FS1/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/f8e24d78314ed44b137c90cbf50b1c1d-thumbnail.jpg" group-title="24/7 STREAMS", 24/7 SpongeBob Squarepants [24/7 SpongeBob Squarepants]
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/6c3ac49157a0751a52c7110b0f4a79bd-thumbnail.jpg" group-title="BASKETBALL", UConn Huskies at Butler Bulldogs [SD | FS1]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://embedindia.st/
-https://p19-common-sign.indianservers.st/secure/GJOfJFaHDHDltBknEzHVTQoQCbUEDYFM/0/1798841013/spongebob_540p/index.m3u8
+https://netanyahu.indianservers.st/secure/uReBZGNImDEPZuADRJzyOEjXUvpCrjRm/1798750800/1798779600/FS1_540p/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/ee8c170abe547f6de54dd03fbba20ba0-thumbnail.jpg" group-title="BASKETBALL", Los Angeles Lakers vs. New Orleans Pelicans [HD | Home]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://embedindia.st/
+https://netanyahu.indianservers.st/secure/PJfomWivYRsUzFYXDhypniBSOLSDYQSL/1798754400/1798783200/nba_neworleanspelicans/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/ee8c170abe547f6de54dd03fbba20ba0-thumbnail.jpg" group-title="BASKETBALL", Los Angeles Lakers vs. New Orleans Pelicans [SD | Home]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://embedindia.st/
+https://netanyahu.indianservers.st/secure/spHSzvOywuNiOluWnDcqdQVYpdowoKXV/1798754400/1798783200/nba_neworleanspelicans_540p/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/9754b3e36138c919a7cb9c182e3bb87d-thumbnail.jpg" group-title="BASKETBALL", Miami Heat vs. Oklahoma City Thunder [HD | Home]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://embedindia.st/
+https://netanyahu.indianservers.st/secure/KPBbhYOjqwGuTbOrTuEcMeVqcWwWmIqV/1798754400/1798783200/nba_oklahomacitythunder/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/9754b3e36138c919a7cb9c182e3bb87d-thumbnail.jpg" group-title="BASKETBALL", Miami Heat vs. Oklahoma City Thunder [SD | Home]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://embedindia.st/
+https://netanyahu.indianservers.st/secure/UnYnOPZetGuEgozFYbzECNnYWXIoKnkF/1798754400/1798783200/nba_oklahomacitythunder_540p/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/60888975143fbd3598471c596f56227f-thumbnail.jpg" group-title="BASKETBALL", New York Knicks vs. Phoenix Suns [HD | NBA TV]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://embedindia.st/
+https://netanyahu.indianservers.st/secure/bVISrYZicZqgvXRvmjTJKBgTFuyblpAZ/1798758000/1798786800/nba_phoenixsuns_national/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/60888975143fbd3598471c596f56227f-thumbnail.jpg" group-title="BASKETBALL", New York Knicks vs. Phoenix Suns [SD | NBA TV]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://embedindia.st/
+https://netanyahu.indianservers.st/secure/CIqWPmUkolNsiMquaAOPuhKrLokdkFtY/1798758000/1798786800/nba_phoenixsuns_national_540p/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/00e4a1fdb33e17fe50bb47b2b6ebfdfb-thumbnail.jpg" group-title="BASKETBALL", Tasmania JackJumpers vs. Perth Wildcats [HD | ESPN]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://embedindia.st/
+https://p19-oec-eu-common-no.indianservers.st/secure/JHexNuBcFvzxDWufPCKyQARzPBquGUZX/1798781400/1798810200/espnau/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/00e4a1fdb33e17fe50bb47b2b6ebfdfb-thumbnail.jpg" group-title="BASKETBALL", Tasmania JackJumpers vs. Perth Wildcats [SD | ESPN]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://embedindia.st/
+https://p19-oec-eu-common-no.indianservers.st/secure/edpOcolSwxctBtgfIOVnAmjtDnHTVAqt/1798781400/1798810200/espnau_540p/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/2e3cba2a94ae6af4b958675e73fe91e9-thumbnail.jpg" group-title="CRICKET", Willow [HD | Willow]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://embedindia.st/
+https://p19-oec-eu-common-no.indianservers.st/secure/GcFEkaDJURcLAoqfAqZkESstCrbOwrnT/0/1798844169/streamed-willow/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/2e3cba2a94ae6af4b958675e73fe91e9-thumbnail.jpg" group-title="CRICKET", Willow [SD | Willow]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://embedindia.st/
+https://p19-oec-eu-common-no.indianservers.st/secure/fbUAYgJRUGkRvETYmBuDCMvsSlrIHwhP/0/1798844221/streamed-willow_540p/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/5dfe2fc8e56d59add47afb0f6e996e55-thumbnail.jpg" group-title="CRICKET", Fox Cricket [HD | Kayo]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://embedindia.st/
+https://p19-oec-eu-common-no.indianservers.st/secure/TabLXBkOkcfEtjyYjAKrhIelfomTVmKF/0/1798844171/foxcricket/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/5dfe2fc8e56d59add47afb0f6e996e55-thumbnail.jpg" group-title="CRICKET", Fox Cricket [SD | Kayo]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://embedindia.st/
+https://bharat.indianservers.st/secure/hYgREUMoQJkYHRYtkEkukFsOdAzQHmTf/0/1798844221/foxcricket_540p/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/4a70bb8cf331b8ab0299fd836b56e2ed-thumbnail.jpg" group-title="ICE HOCKEY", NHL Network [HD | NHL Network]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://embedindia.st/
+https://bharat.indianservers.st/secure/ZZDSnGNiwvvdxHXeJNGgTHDMXVKGeHKh/0/1798844204/NHLN/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/4a70bb8cf331b8ab0299fd836b56e2ed-thumbnail.jpg" group-title="ICE HOCKEY", NHL Network [SD | NHL Network]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://embedindia.st/
+https://bharat.indianservers.st/secure/knOKfQhbhskswWcdwaBDXjerpsuwTTKT/0/1798844224/NHLN_540p/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/e29bb13a790548f3c33b41331f44f184-thumbnail.jpg" group-title="ICE HOCKEY", St. Louis Blues vs. Vegas Golden Knights [HD | Scripps Sports]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://embedindia.st/
+https://bharat.indianservers.st/secure/ZAujgdtfKSvfkBGkZxzbCxJlpyxeWKTK/1798736400/1798765200/vegasgoldenknights/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/e29bb13a790548f3c33b41331f44f184-thumbnail.jpg" group-title="ICE HOCKEY", St. Louis Blues vs. Vegas Golden Knights [SD | Scripps Sports]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://embedindia.st/
+https://bharat.indianservers.st/secure/kQZIqSnxNnRXvComGSanvSqertsUHmlJ/1798736400/1798765200/vegasgoldenknights_540p/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/c511a97d8b03afa323b7ff3105c90515-thumbnail.jpg" group-title="ICE HOCKEY", Finland vs. Slovakia [HD | TSN]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://embedindia.st/
+https://bharat.indianservers.st/secure/RsLXIaCCCTXNMmOOapoKKqXwJlJSljrh/1798738200/1798765200/tsn3/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/c511a97d8b03afa323b7ff3105c90515-thumbnail.jpg" group-title="ICE HOCKEY", Finland vs. Slovakia [SD | TSN]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://embedindia.st/
+https://bharat.indianservers.st/secure/ekYtiaetPXUiiOIUJHqyYHHpVNwoXjHc/1798738200/1798765200/tsn3_540p/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/1ee170eaaf03ab9ad031e8d96b861793-thumbnail.jpg" group-title="ICE HOCKEY", Colorado Avalanche vs. Utah Mammoth [HD | TNT]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://embedindia.st/
+https://bharat.indianservers.st/secure/aYWAULTkGQXTFBrRPfRpAfKAxTxJWcqJ/1798747200/1798776000/utahmammoth/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/1ee170eaaf03ab9ad031e8d96b861793-thumbnail.jpg" group-title="ICE HOCKEY", Colorado Avalanche vs. Utah Mammoth [SD | TNT]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://embedindia.st/
+https://p16-common-sign.indianservers.st/secure/zstQuTNKauaTborZKyWlLatcqUmdDZyJ/1798747200/1798776000/utahmammoth_540p/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/cd98c91bba69f58f7457d4b13b213c80-thumbnail.jpg" group-title="ICE HOCKEY", Czechia vs. Canada [HD | TSN]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://embedindia.st/
+https://p16-common-sign.indianservers.st/secure/UTKyccPJvTlMnhgYYVzhSzHjMzagBhvb/1798747200/1798774200/tsn4/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/cd98c91bba69f58f7457d4b13b213c80-thumbnail.jpg" group-title="ICE HOCKEY", Czechia vs. Canada [SD | TSN]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://embedindia.st/
+https://p16-common-sign.indianservers.st/secure/rGhquDGEMzNAAaGeaFLemzEpPcRUvSkT/1798747200/1798774200/tsn4_540p/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/3da1c82f1a99c542bbe3f6b4c621eb98-thumbnail.jpg" group-title="ICE HOCKEY", Winnipeg Jets vs. Calgary Flames [HD | ESPN+]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://embedindia.st/
+https://p16-common-sign.indianservers.st/secure/bAGQojnxaUQgWeJiezKsNxmGYsWBvEBP/1798754400/1798783200/calgaryflames/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/3da1c82f1a99c542bbe3f6b4c621eb98-thumbnail.jpg" group-title="ICE HOCKEY", Winnipeg Jets vs. Calgary Flames [SD | ESPN+]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://embedindia.st/
+https://p16-common-sign.indianservers.st/secure/SjjDnJqSndSayKcwAKMLNIJBcSYtJTng/1798754400/1798783200/calgaryflames_540p/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/741c0b680e1b01abe4ff62efd68363cc-thumbnail.jpg" group-title="ICE HOCKEY", United States vs. Sweden [HD | TSN]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://embedindia.st/
+https://p16-common-sign.indianservers.st/secure/KzfBtGATPOlhTHxNupFAmRQeWsFDoJPf/1798756200/1798783200/tsn2/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/741c0b680e1b01abe4ff62efd68363cc-thumbnail.jpg" group-title="ICE HOCKEY", United States vs. Sweden [SD | TSN]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://embedindia.st/
+https://vishnu.indianservers.st/secure/eZPOsGmMvfrMryiHvzvEDIDZSgXETIOX/1798756200/1798783200/tsn2_540p/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/3395a9102f3057e3432a1f79bcdc2e1f-thumbnail.jpg" group-title="ICE HOCKEY", New York Rangers vs. Dallas Stars [HD | KDFI]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://embedindia.st/
+https://vishnu.indianservers.st/secure/apikVMCjCYOFKjoWxlMtzNzkzfkcmfWt/1798758000/1798786800/dallasstars/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/3395a9102f3057e3432a1f79bcdc2e1f-thumbnail.jpg" group-title="ICE HOCKEY", New York Rangers vs. Dallas Stars [SD | KDFI]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://embedindia.st/
+https://vishnu.indianservers.st/secure/YRpGPLWRzCUBGTDlcdwRsxShHyLLAIFX/1798758000/1798786800/dallasstars_540p/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/b34215465588fabefc5ed64051b4f8fc-thumbnail.jpg" group-title="MISCELLANEOUS", Kill Tony LIVE New Year's Eve 2026 [HD | PPV]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://embedindia.st/
+https://vishnu.indianservers.st/secure/aeDHyQZYmrlejGWemtBdNEEUwEBHwmhn/1798747200/1798786800/killtony/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/b34215465588fabefc5ed64051b4f8fc-thumbnail.jpg" group-title="MISCELLANEOUS", Kill Tony LIVE New Year's Eve 2026 [SD | PPV]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://embedindia.st/
+https://vishnu.indianservers.st/secure/JjHuqYrzJIxOCrWpUyybrvdntKbMnjhY/1798747200/1798786800/killtony_540p/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/5ec4933f4ae6363e151dfe5c75ad24e3-thumbnail.jpg" group-title="RUGBY", Fox League [HD | Kayo]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://embedindia.st/
+https://vishnu.indianservers.st/secure/wjNEntHPYONpyBhyXMFxBfKVrfWLQGFf/0/1798844211/foxleague/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/5ec4933f4ae6363e151dfe5c75ad24e3-thumbnail.jpg" group-title="RUGBY", Fox League [SD | Kayo]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://embedindia.st/
+https://vishnu.indianservers.st/secure/OBivKFuAVZhBFAYHPanIokWMwtgfJhDF/0/1798844237/foxleague_540p/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/cdab425a6142f35617238cfe7a753d18-thumbnail.jpg" group-title="TENNIS", Tennis Channel [HD | Tennis Channel]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://embedindia.st/
+https://netanyahu.indianservers.st/secure/IQUwiLrthGhQqDkLjLBuRiZhwEcYfWxb/0/1798844206/tennis/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/cdab425a6142f35617238cfe7a753d18-thumbnail.jpg" group-title="TENNIS", Tennis Channel [SD | Tennis Channel]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://embedindia.st/
+https://netanyahu.indianservers.st/secure/AqUWNpFnoDAkmwPShmeyAklEkjHKStwC/0/1798844239/tennis_540p/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/78f581ee61589a76f6bcdeb095f95c12-thumbnail.jpg" group-title="WRESTLING", TNA Impact [HD | AMC]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://embedindia.st/
+https://netanyahu.indianservers.st/secure/XqtYxPnhhzuGypxDFMkRyigONhhozqck/1798758000/1798786800/AMC/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/78f581ee61589a76f6bcdeb095f95c12-thumbnail.jpg" group-title="WRESTLING", TNA Impact [SD | AMC]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://embedindia.st/
+https://netanyahu.indianservers.st/secure/AoYZstssqNSllqRNyDBjSNwyHcOODBAM/1798758000/1798786800/AMC_540p/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://thumbs.poocloud.in/southpark/preview.jpg" group-title="24/7 STREAMS", 24/7 South Park [HD | 24/7 channel]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://embedindia.st/
+https://netanyahu.indianservers.st/secure/EabYIijuALSElRXDTUEtzGiztNxywywt/0/1798844241/southpark/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://thumbs.poocloud.in/southpark/preview.jpg" group-title="24/7 STREAMS", 24/7 South Park [SD | 24/7 channel]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://embedindia.st/
+https://netanyahu.indianservers.st/secure/nALfiWnZzfOrriemBtRrsmWMnZPUlGDG/0/1798844242/southpark_540p/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/213d77252211e1926309f43b38263a4f-thumbnail.jpg" group-title="24/7 STREAMS", 24/7 COWS [HD | 24/7 channel]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://embedindia.st/
+https://netanyahu.indianservers.st/secure/QgyfhXWmmPXarhcNpIIWnrfqVQpytBfk/0/1798844198/cows/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/213d77252211e1926309f43b38263a4f-thumbnail.jpg" group-title="24/7 STREAMS", 24/7 COWS [SD | 24/7 channel]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://embedindia.st/
+https://p19-common-sign.indianservers.st/secure/ptTLhNSGOaMuvVceHeNTlDkaSsdBMzQF/0/1798844243/cows_540p/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://thumbs.poocloud.in/familyguy/preview.jpg" group-title="24/7 STREAMS", 24/7 Family Guy [HD | 24/7 channel]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://embedindia.st/
+https://p19-common-sign.indianservers.st/secure/kLHSXzRXOgNmWETdwUlyesjpYIwuoXae/0/1798844238/familyguy/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://thumbs.poocloud.in/familyguy/preview.jpg" group-title="24/7 STREAMS", 24/7 Family Guy [SD | 24/7 channel]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://embedindia.st/
+https://p19-common-sign.indianservers.st/secure/XEQMYQXQHuYLGzqoGhDYHitTBFgkqdEy/0/1798844244/familyguy_540p/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://thumbs.poocloud.in/thesimpsons/preview.jpg" group-title="24/7 STREAMS", 24/7 The Simpsons [HD | 24/7 channel]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://embedindia.st/
+https://p19-common-sign.indianservers.st/secure/ecrMmBwoPZNOtOwHFymuauDHOURmVdpH/0/1798844245/thesimpsons/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://thumbs.poocloud.in/thesimpsons/preview.jpg" group-title="24/7 STREAMS", 24/7 The Simpsons [SD | 24/7 channel]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://embedindia.st/
+https://p19-common-sign.indianservers.st/secure/pqIZJhfzhiuOMeOuortrcMqLfqOrbYZi/0/1798844246/thesimpsons_540p/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/f8e24d78314ed44b137c90cbf50b1c1d-thumbnail.jpg" group-title="24/7 STREAMS", 24/7 SpongeBob Squarepants [HD | 24/7 channel]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://embedindia.st/
+https://p19-common-sign.indianservers.st/secure/CMUvFIwgvLRgcUToFSrtWUDAFxuohFAc/0/1798844218/spongebob/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/f8e24d78314ed44b137c90cbf50b1c1d-thumbnail.jpg" group-title="24/7 STREAMS", 24/7 SpongeBob Squarepants [SD | 24/7 channel]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://embedindia.st/
+https://p19-common-sign.indianservers.st/secure/EvcJGinLLNcLSoBSipLjuJulWwFBQObg/0/1798844247/spongebob_540p/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/0b5137de6f5809a3c652fad1b9c1bd57-thumbnail.jpg" group-title="24/7 STREAMS", Rally TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://streamer.st/
 https://rally-tv-live.akamaized.net/hls/live/2117704/RallyTV-Pri/master.m3u8
 
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/d7f778fdf3a78f715d03d17e67451530-thumbnail.jpg" group-title="24/7 STREAMS", CNN [CNN]
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/d7f778fdf3a78f715d03d17e67451530-thumbnail.jpg" group-title="24/7 STREAMS", CNN [HD | CNN]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://embedindia.st/
-https://p19-common-sign.indianservers.st/secure/fPwUAhHXMDNBslQWzEPHreFJxGmcHyhM/0/1798840971/CNN/index.m3u8
+https://p19-oec-general-useast5.indianservers.st/secure/PkyrfcGtxaFyejaMzSyARdOtPvykyrBm/0/1798844191/CNN/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/d7f778fdf3a78f715d03d17e67451530-thumbnail.jpg" group-title="24/7 STREAMS", CNN [CNN]
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/d7f778fdf3a78f715d03d17e67451530-thumbnail.jpg" group-title="24/7 STREAMS", CNN [SD | CNN]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://embedindia.st/
-https://p19-common-sign.indianservers.st/secure/ZUYpwcwkYrRtLYfIZXPTcJkVaAuwYopO/0/1798841015/CNN_540p/index.m3u8
+https://p19-oec-general-useast5.indianservers.st/secure/hxTlipuuojKcTNauIuXcRpLMuvKQVdEe/0/1798844215/CNN_540p/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/d2a0d8cc64b2affb7efc5b466a31f524-thumbnail.jpg" group-title="24/7 STREAMS", Fox News [Fox News]
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/d2a0d8cc64b2affb7efc5b466a31f524-thumbnail.jpg" group-title="24/7 STREAMS", Fox News [HD | Fox News]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://embedindia.st/
-https://p19-common-sign.indianservers.st/secure/lyvjCAykacLwCfmGGAEjEWCnqCZqfeBL/0/1798840993/FOXN/index.m3u8
+https://p19-oec-general-useast5.indianservers.st/secure/kwQhWnYDCzNDZdwmZORKAryYnzOYBcTU/0/1798844213/FOXN/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/d2a0d8cc64b2affb7efc5b466a31f524-thumbnail.jpg" group-title="24/7 STREAMS", Fox News [Fox News]
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/d2a0d8cc64b2affb7efc5b466a31f524-thumbnail.jpg" group-title="24/7 STREAMS", Fox News [SD | Fox News]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://embedindia.st/
-https://p19-common-sign.indianservers.st/secure/wCBHjwgMzqmuxTEnwQEgASNATimdUAfd/0/1798841009/FOXN_540p/index.m3u8
+https://p19-oec-general-useast5.indianservers.st/secure/wHVCmfAepEdjeYURsfWMUPWtaNMmPGkL/0/1798844251/FOXN_540p/index.m3u8
 
