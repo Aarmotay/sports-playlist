@@ -10,8 +10,8 @@ https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/playlist.m3u
 
 ## ✨ Features
 
-- 🔴 Live matches auto-detected
-- 📅 Today's matches included  
+- 📺 Events loaded from the PPV catalog API
+- 🎯 Only direct HLS URLs are included; embed-only sources are skipped
 - 🚫 Ad-free streams only
 - 🔄 Auto-updates every 30 minutes
 - 📱 Works with any IPTV player

@@ -1,9 +1,16 @@
 import requests
-import json
-import time
 from datetime import datetime
 
-BASE_URL = "https://ppv.st/api"
+API_BASES = (
+    "https://api.ppv.st/api",
+    "https://api.ppv.tj/api",
+    "https://api.ppvs.pk/api",
+    "https://api.ppv.rw/api",
+    "https://api.ppv.ms/api",
+    "https://api.ppv.bi/api",
+    "https://api.ppv.ug/api",
+    "https://api.ppv.cx/api",
+)
 HEADERS = {
     "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
     "Referer": "https://ppv.st/",
@@ -34,59 +41,74 @@ def get_poster_url(poster):
         return f"https://ppv.st{poster}"
     return f"https://ppv.st/api/images/proxy/{poster}"
 
-def get_streams(source, match_id, retry=2):
-    """একটা match এর stream URLs বের করো"""
-    for attempt in range(retry):
-        try:
-            url = f"{BASE_URL}/stream/{source}/{match_id}"
-            res = requests.get(url, headers=HEADERS, timeout=10)
-            if res.status_code == 200:
-                data = res.json()
-                return data if isinstance(data, list) else [data]
-        except Exception as e:
-            if attempt < retry - 1:
-                time.sleep(1)
-    return []
-
-def extract_hls_url(stream):
-    """Stream object থেকে HLS URL বের করো"""
-    if not isinstance(stream, dict):
+def extract_hls_url(event):
+    """Return only direct HLS URLs exposed by the catalog API."""
+    if not isinstance(event, dict):
         return None
 
-    # সব possible field names check করো
-    fields = [
-        'hls', 'url', 'streamUrl', 'stream_url', 'link',
-        'hlsUrl', 'hls_url', 'playbackUrl', 'playback_url',
-        'm3u8', 'source', 'stream', 'live_url', 'liveUrl',
-    ]
+    candidates = [event.get("m3u8")]
+    sources = event.get("sources", [])
+    if not isinstance(sources, list):
+        sources = []
+    for source in sources:
+        if isinstance(source, dict) and source.get("type") == "playlist":
+            candidates.append(source.get("data") or source.get("url"))
 
-    for field in fields:
-        val = stream.get(field, '')
-        if isinstance(val, str) and val and '.m3u8' in val:
-            if not is_ad_url(val):
-                return val
-
-    # Nested check
-    for key, val in stream.items():
-        if isinstance(val, str) and '.m3u8' in val and not is_ad_url(val):
-            return val
-        if isinstance(val, dict):
-            result = extract_hls_url(val)
-            if result:
-                return result
+    for value in candidates:
+        if isinstance(value, str) and ".m3u8" in value and not is_ad_url(value):
+            return value
 
     return None
 
-def get_matches(endpoint):
-    """Matches fetch করো"""
-    try:
-        url = f"{BASE_URL}/matches/{endpoint}"
-        res = requests.get(url, headers=HEADERS, timeout=15)
-        if res.status_code == 200:
-            return res.json()
-    except Exception as e:
-        print(f"  Error fetching {endpoint}: {e}")
-    return []
+def get_matches():
+    """Fetch and flatten the provider's category-grouped catalog."""
+    errors = []
+    for base in API_BASES:
+        url = f"{base}/streams"
+        try:
+            res = requests.get(url, headers=HEADERS, timeout=15)
+            res.raise_for_status()
+        except requests.RequestException as error:
+            errors.append(f"{url}: {error}")
+            continue
+
+        try:
+            payload = res.json()
+        except ValueError:
+            content_type = res.headers.get("Content-Type", "unknown")
+            body = " ".join(res.text.split())[:160]
+            errors.append(
+                f"{url}: expected JSON, got HTTP {res.status_code} "
+                f"({content_type}); response: {body!r}"
+            )
+            continue
+
+        if not isinstance(payload, dict) or payload.get("success") is not True:
+            errors.append(f"{url}: API response was unsuccessful or malformed")
+            continue
+
+        categories = payload.get("streams")
+        if not isinstance(categories, list):
+            errors.append(f"{url}: response did not contain a streams list")
+            continue
+
+        matches = []
+        for category in categories:
+            if not isinstance(category, dict):
+                continue
+            category_name = category.get("category", "sports")
+            events = category.get("streams", [])
+            if not isinstance(events, list):
+                continue
+            for event in events:
+                if isinstance(event, dict):
+                    matches.append({
+                        **event,
+                        "category": event.get("category_name") or category_name,
+                    })
+        return matches
+
+    raise RuntimeError("Unable to fetch PPV catalog: " + " | ".join(errors))
 
 def generate_playlist():
     now = datetime.utcnow().strftime("%Y-%m-%d %H:%M UTC")
@@ -104,32 +126,10 @@ def generate_playlist():
     print(f"🚀 Starting playlist generation at {now}")
     print("=" * 50)
 
-    # Endpoints priority order
-    endpoints = [
-        ("live", "🔴 LIVE"),
-        ("all-today", "📅 TODAY"),
-    ]
-
-    # Sport categories
-    sports_endpoints = [
-        "cricket", "football", "basketball", "tennis",
-        "hockey", "baseball", "motor-sports", "fight",
-        "rugby", "golf", "other"
-    ]
-
-    all_matches = []
-
-    # Live + Today matches
-    for ep, label in endpoints:
-        matches = get_matches(ep)
-        print(f"{label}: {len(matches)} matches found")
-        all_matches.extend(matches)
-
-    # Sport specific
-    for sport in sports_endpoints:
-        matches = get_matches(sport)
-        if matches:
-            all_matches.extend(matches)
+    all_matches = get_matches()
+    print(f"📺 Catalog: {len(all_matches)} events found")
+    if not all_matches:
+        raise RuntimeError("PPV catalog was empty; leaving playlist.m3u unchanged")
 
     # Duplicate remove
     seen_ids = set()
@@ -145,90 +145,28 @@ def generate_playlist():
     print("Fetching streams...")
 
     for match in unique_matches:
-        title    = match.get('title', 'Live Match')
-        category = match.get('category', 'sports').upper()
-        poster   = get_poster_url(match.get('poster', ''))
-        sources  = match.get('sources', [])
-        date_ms  = match.get('date', 0)
+        title = match.get("name", "Live Match")
+        category = match.get("category", "sports").upper()
+        poster = get_poster_url(match.get("poster", ""))
+        hls_url = extract_hls_url(match)
+        if not hls_url or hls_url in seen_urls:
+            continue
 
-        # Time format
-        try:
-            match_time = datetime.utcfromtimestamp(date_ms / 1000).strftime("%H:%M UTC")
-        except:
-            match_time = ""
+        seen_urls.add(hls_url)
+        playlist += (
+            f'#EXTINF:-1 tvg-logo="{poster}" group-title="{category}", {title}\n'
+            f'#EXTVLCOPT:http-user-agent={HEADERS["User-Agent"]}\n'
+            f'#EXTVLCOPT:http-referrer={HEADERS["Referer"]}\n'
+            f"{hls_url}\n\n"
+        )
+        total_matches += 1
+        total_channels += 1
 
-        match_channels = 0
-
-        for src_idx, src in enumerate(sources):
-            source   = src.get('source', '')
-            match_id = src.get('id', '')
-
-            if not source or not match_id:
-                continue
-
-            streams = get_streams(source, match_id)
-
-            # Small delay to avoid rate limit
-            time.sleep(0.3)
-
-            for stream_idx, stream in enumerate(streams):
-                hls_url = extract_hls_url(stream)
-
-                if not hls_url:
-                    continue
-
-                # Skip ads
-                if is_ad_url(hls_url):
-                    continue
-
-                if hls_url in seen_urls:
-                    continue
-
-                seen_urls.add(hls_url)
-
-                # Server name
-                server_name = (
-                    stream.get('name') or
-                    stream.get('server') or
-                    f"{source.capitalize()} {stream_idx + 1}"
-                )
-
-                # User agent
-                user_agent = (
-                    stream.get('userAgent') or
-                    stream.get('user_agent') or
-                    "Mozilla/5.0 (Linux; Android 10) AppleWebKit/537.36"
-                )
-
-                # Referer
-                referer = (
-                    stream.get('referer') or
-                    stream.get('Referer') or
-                    "https://ppv.st/"
-                )
-
-                channel_name = f"{title}"
-                if len(sources) > 1 or len(streams) > 1:
-                    channel_name = f"{title} [{server_name}]"
-
-                playlist += f'#EXTINF:-1 tvg-logo="{poster}" group-title="{category}", {channel_name}\n'
-
-                if user_agent:
-                    playlist += f'#EXTVLCOPT:http-user-agent={user_agent}\n'
-
-                if referer:
-                    playlist += f'#EXTVLCOPT:http-referrer={referer}\n'
-
-                playlist += f'{hls_url}\n\n'
-
-                match_channels += 1
-                total_channels += 1
-
-        if match_channels > 0:
-            total_matches += 1
-            print(f"  ✅ {title} ({category}) — {match_channels} streams")
-        else:
-            print(f"  ❌ {title} — no streams found")
+    if total_channels == 0:
+        raise RuntimeError(
+            "PPV catalog contains no direct HLS URLs (only embed sources); "
+            "leaving playlist.m3u unchanged"
+        )
 
     # Save playlist
     with open("playlist.m3u", "w", encoding="utf-8") as f:
