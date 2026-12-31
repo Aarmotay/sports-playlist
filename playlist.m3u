@@ -1,6 +1,151 @@
 #EXTM3U
 #PLAYLIST: PPV Sports Live
-# Auto-generated: 2026-12-31 16:25 UTC
+# Auto-generated: 2026-12-31 17:26 UTC
 # Source: ppv.st
 # Ad-free playlist
+
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/5ed7ea60fe8e3842203b0741187f0fd7-thumbnail.jpg" group-title="AMERICAN FOOTBALL", NFL Network [NFL Network]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://embedindia.st/
+https://p19-common-sign.indianservers.st/secure/KaxNiFsDlGtOobrwGIVLfxIqMdgWaLvb/0/1798824325/NFLN/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/5ed7ea60fe8e3842203b0741187f0fd7-thumbnail.jpg" group-title="AMERICAN FOOTBALL", NFL Network [NFL Network]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://embedindia.st/
+https://p19-common-sign.indianservers.st/secure/HNvfkVNJSYyFTxObWSiaCtZoDRSYBZVh/0/1798824320/NFLN_540p/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/514cf8272ec290889a5ce6fd299fb9c8-thumbnail.jpg" group-title="AUSTRALIAN FOOTBALL", Fox Footy [Fox Footy]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://embedindia.st/
+https://p19-common-sign.indianservers.st/secure/qVHdHBaeUtQvSVxrEsYDNQycGNiJRUep/0/1798824370/foxfooty/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/514cf8272ec290889a5ce6fd299fb9c8-thumbnail.jpg" group-title="AUSTRALIAN FOOTBALL", Fox Footy [Fox Footy]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://embedindia.st/
+https://p19-common-sign.indianservers.st/secure/mrpNQnkKTTjElGPPfuMWWRwTAgnueQQo/0/1798824318/foxfooty_540p/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/2e3cba2a94ae6af4b958675e73fe91e9-thumbnail.jpg" group-title="CRICKET", Willow [Willow]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://embedindia.st/
+https://p19-common-sign.indianservers.st/secure/gTrUYobTBBUMBmEfTnAOzeOapaqWSopW/0/1798824371/streamed-willow/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/2e3cba2a94ae6af4b958675e73fe91e9-thumbnail.jpg" group-title="CRICKET", Willow [Willow]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://embedindia.st/
+https://p19-common-sign.indianservers.st/secure/mLNAKyAHanMFbcGUJoTLgdWHaWvxzOnz/0/1798824315/streamed-willow_540p/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/5dfe2fc8e56d59add47afb0f6e996e55-thumbnail.jpg" group-title="CRICKET", Fox Cricket [Fox Cricket]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://embedindia.st/
+https://p19-common-sign.indianservers.st/secure/FSMaYOcqSXcXdyEVSPPMetjKySpFyqBv/0/1798824372/foxcricket/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/5dfe2fc8e56d59add47afb0f6e996e55-thumbnail.jpg" group-title="CRICKET", Fox Cricket [Fox Cricket]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://embedindia.st/
+https://p19-common-sign.indianservers.st/secure/SoDepzSjWGVIHOfQkKBHczxwOeIPmrmp/0/1798824333/foxcricket_540p/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/4a70bb8cf331b8ab0299fd836b56e2ed-thumbnail.jpg" group-title="ICE HOCKEY", NHL Network [NHL Network]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://embedindia.st/
+https://p16-common-sign.indianservers.st/secure/kytbxrhWelrCHzkmpkOuUWzMmlSifoQj/0/1798824328/NHLN/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/4a70bb8cf331b8ab0299fd836b56e2ed-thumbnail.jpg" group-title="ICE HOCKEY", NHL Network [NHL Network]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://embedindia.st/
+https://p16-common-sign.indianservers.st/secure/eeCSTXXPTLAEzFkunltGsIDvTBSpvVZK/0/1798824373/NHLN_540p/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/5ec4933f4ae6363e151dfe5c75ad24e3-thumbnail.jpg" group-title="RUGBY", Fox League [Fox League]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://embedindia.st/
+https://p16-common-sign.indianservers.st/secure/KKwglmDavVlKFaVQElUVIfrkDnALOThS/0/1798824359/foxleague/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/5ec4933f4ae6363e151dfe5c75ad24e3-thumbnail.jpg" group-title="RUGBY", Fox League [Fox League]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://embedindia.st/
+https://p16-common-sign.indianservers.st/secure/mTWgMJDYRskbrOczzVOnPFEnAaEVEmaF/0/1798824315/foxleague_540p/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/cdab425a6142f35617238cfe7a753d18-thumbnail.jpg" group-title="TENNIS", Tennis Channel [Tennis Channel]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://embedindia.st/
+https://p16-common-sign.indianservers.st/secure/uxzuGTCDofOUGHUlRqmntSzjGyavuiCk/0/1798824327/tennis/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/cdab425a6142f35617238cfe7a753d18-thumbnail.jpg" group-title="TENNIS", Tennis Channel [Tennis Channel]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://embedindia.st/
+https://p16-common-sign.indianservers.st/secure/VSUJcZFMsyaXKjaVwpauSlWtrBQSeJrI/0/1798824356/tennis_540p/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://thumbs.poocloud.in/southpark/preview.jpg" group-title="24/7 STREAMS", 24/7 South Park [24/7 South Park]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://embedindia.st/
+https://p16-common-sign.indianservers.st/secure/yikzlkTuGtqSTHzGJsZryXiIYhTcxUqA/0/1798824370/southpark/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://thumbs.poocloud.in/southpark/preview.jpg" group-title="24/7 STREAMS", 24/7 South Park [24/7 South Park]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://embedindia.st/
+https://p16-common-sign.indianservers.st/secure/ygPBLbyeiQQSLrPPdSvoNQaOKtPYxxAh/0/1798824376/southpark_540p/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/213d77252211e1926309f43b38263a4f-thumbnail.jpg" group-title="24/7 STREAMS", 24/7 COWS [24/7 COWS]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://embedindia.st/
+https://p16-common-sign.indianservers.st/secure/IgCQhBIBOfdQGvHzikidPbKganyCuTMq/0/1798824377/cows/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/213d77252211e1926309f43b38263a4f-thumbnail.jpg" group-title="24/7 STREAMS", 24/7 COWS [24/7 COWS]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://embedindia.st/
+https://p16-common-sign.indianservers.st/secure/VOzRylMoroLGmQfuDluRbrSNVSXZzItq/0/1798824377/cows_540p/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://thumbs.poocloud.in/familyguy/preview.jpg" group-title="24/7 STREAMS", 24/7 Family Guy [24/7 Family Guy]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://embedindia.st/
+https://p16-common-sign.indianservers.st/secure/qQGPADCvtwkmQRCkdXsDUhXjhRZwZysM/0/1798824325/familyguy/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://thumbs.poocloud.in/familyguy/preview.jpg" group-title="24/7 STREAMS", 24/7 Family Guy [24/7 Family Guy]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://embedindia.st/
+https://p19-oec-general-useast5.indianservers.st/secure/gQJeyPNETKdWejnfRLtPhaPcqvyQFGwU/0/1798824378/familyguy_540p/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://thumbs.poocloud.in/thesimpsons/preview.jpg" group-title="24/7 STREAMS", 24/7 The Simpsons [24/7 The Simpsons]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://embedindia.st/
+https://p19-oec-general-useast5.indianservers.st/secure/OqwFcbzUJmoFNHejrpmuZIWBBYvuCuwA/0/1798824378/thesimpsons/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://thumbs.poocloud.in/thesimpsons/preview.jpg" group-title="24/7 STREAMS", 24/7 The Simpsons [24/7 The Simpsons]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://embedindia.st/
+https://p19-oec-general-useast5.indianservers.st/secure/FJBvsCPtxIIwMpgADaGjEFJejvcilmIY/0/1798824345/thesimpsons_540p/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/f8e24d78314ed44b137c90cbf50b1c1d-thumbnail.jpg" group-title="24/7 STREAMS", 24/7 SpongeBob Squarepants [24/7 SpongeBob Squarepants]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://embedindia.st/
+https://p19-oec-general-useast5.indianservers.st/secure/tzeNpIdZuWsVIBvjaetHHqqyOcEBdoit/0/1798824349/spongebob/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/f8e24d78314ed44b137c90cbf50b1c1d-thumbnail.jpg" group-title="24/7 STREAMS", 24/7 SpongeBob Squarepants [24/7 SpongeBob Squarepants]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://embedindia.st/
+https://p19-oec-general-useast5.indianservers.st/secure/jYTyeIjbJHvEpZInTOJzpUZadspWATcV/0/1798824378/spongebob_540p/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/0b5137de6f5809a3c652fad1b9c1bd57-thumbnail.jpg" group-title="24/7 STREAMS", Rally TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://streamer.st/
+https://rally-tv-live.akamaized.net/hls/live/2117704/RallyTV-Pri/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/d7f778fdf3a78f715d03d17e67451530-thumbnail.jpg" group-title="24/7 STREAMS", CNN [CNN]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://embedindia.st/
+https://p19-oec-general-useast5.indianservers.st/secure/RUMokURWEPVMjcURqaRdGgWujeMjCRBw/0/1798824381/CNN/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/d7f778fdf3a78f715d03d17e67451530-thumbnail.jpg" group-title="24/7 STREAMS", CNN [CNN]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://embedindia.st/
+https://p19-oec-general-useast5.indianservers.st/secure/tzpyNelUXNTtDuKAvohprUzTvcuGbQDN/0/1798824381/CNN_540p/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/d2a0d8cc64b2affb7efc5b466a31f524-thumbnail.jpg" group-title="24/7 STREAMS", Fox News [Fox News]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://embedindia.st/
+https://p19-oec-general-useast5.indianservers.st/secure/kCbvsUjOSGjEkcRdXzPTEyFNRPqyrQOH/0/1798824332/FOXN/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/d2a0d8cc64b2affb7efc5b466a31f524-thumbnail.jpg" group-title="24/7 STREAMS", Fox News [Fox News]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://embedindia.st/
+https://p19-oec-general-useast5.indianservers.st/secure/aiqGDNuTBqNsIhJmKganwxYLCnpNpWcC/0/1798824347/FOXN_540p/index.m3u8
 
