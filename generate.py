@@ -32,7 +32,7 @@ AD_DOMAINS = [
     "tracking", "pixel", "banner", "popup", "ads.", "/ads/",
     "adserver", "adnetwork", "advertisement",
 ]
-EMBED_HOSTS = {"taifood-blog.asia", "embedindia.st", "embedindia.com"}
+EMBED_HOSTS = {"taifood-blog.asia", "embedindia.st", "embedindia.com", "streamer.st"}
 MAX_EMBED_EVENTS = 16
 MAX_EMBEDS_PER_EVENT = 2
 

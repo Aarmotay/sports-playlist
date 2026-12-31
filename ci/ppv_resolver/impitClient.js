@@ -5,6 +5,7 @@ const allowedHosts = new Set([
   'taifood-blog.asia',
   'embedindia.st',
   'embedindia.com',
+  'streamer.st',
 ]);
 
 async function safeFetch(url, options = {}) {
