@@ -33,7 +33,7 @@ AD_DOMAINS = [
     "adserver", "adnetwork", "advertisement",
 ]
 EMBED_HOSTS = {"taifood-blog.asia", "embedindia.st", "embedindia.com", "streamer.st"}
-MAX_EMBED_EVENTS = 16
+MAX_EMBED_EVENTS = 60
 MAX_EMBEDS_PER_EVENT = 2
 
 def is_ad_url(url):
@@ -87,8 +87,8 @@ def extract_hls_sources(event):
             continue
         seen_urls.add(value)
         label = (
-            source.get("name")
-            or source.get("source_tag")
+            source.get("source_tag")
+            or source.get("name")
             or source.get("tag")
             or source.get("label")
         )
@@ -110,8 +110,8 @@ def extract_embed_sources(event):
             continue
         seen_urls.add(embed_url)
         label = (
-            source.get("name")
-            or source.get("source_tag")
+            source.get("source_tag")
+            or source.get("name")
             or source.get("tag")
             or event.get("name")
         )
@@ -128,7 +128,7 @@ def resolve_embed(embed_url):
         print(f"  Skipping unsupported embed host: {parsed.hostname or 'invalid URL'}")
         return None
 
-    match = re.search(r"/embed(?:-noads)?/(?:admin/)?([^/?#]+)", parsed.path)
+    match = re.search(r"/embed(?:-noads)?/(?:admin/)?([^?#]+)", parsed.path)
     if not match:
         print("  Skipping embed URL without a recognized player path")
         return None
@@ -296,9 +296,18 @@ def generate_playlist():
     resolver_events = [
         match for match in unique_matches if is_current_or_soon(match, now_epoch)
     ]
+
+    def is_always_live(event):
+        return (
+            event.get("always_live") in (True, 1, "1")
+            or event.get("tag") == "24/7 channel"
+        )
+
+    # Resolve live and upcoming sports events first. 24/7 channels come after
+    # them so they cannot use up the resolver budget.
     resolver_events.sort(
         key=lambda event: (
-            0 if event.get("always_live") in (True, 1, "1") else 1,
+            1 if is_always_live(event) else 0,
             int(event.get("starts_at") or 0),
         )
     )
