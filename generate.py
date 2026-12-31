@@ -196,17 +196,37 @@ def resolve_embed(embed_url):
     )
     return hls_url, stream_referer
 
-def is_current_or_soon(event, now):
-    always_live = event.get("always_live") in (True, 1, "1")
-    if always_live or event.get("tag") == "24/7 channel":
+def is_247_channel(event):
+    """Return True for always-on channels and 24/7 streams."""
+    if not isinstance(event, dict):
         return True
+    if event.get("always_live") in (True, 1, "1"):
+        return True
+    if event.get("tag") == "24/7 channel":
+        return True
+    category = str(event.get("category") or "").strip().lower()
+    if "24/7" in category:
+        return True
+    name = str(event.get("name") or "").strip().upper()
+    return name.startswith("24/7 ")
+
+def is_live_event(event):
+    """Return True only for scheduled live events (not TV channels)."""
+    if is_247_channel(event):
+        return False
+    try:
+        return int(event.get("starts_at") or 0) > 0
+    except (TypeError, ValueError):
+        return False
+
+def is_current_or_soon(event, now):
+    if not is_live_event(event):
+        return False
     try:
         starts_at = int(event.get("starts_at") or 0)
         ends_at = int(event.get("ends_at") or 0)
     except (TypeError, ValueError):
         return False
-    if starts_at <= 0:
-        return True
     return starts_at <= now + 12 * 60 * 60 and (ends_at == 0 or ends_at >= now - 60 * 60)
 
 def get_matches():
@@ -289,28 +309,18 @@ def generate_playlist():
             seen_ids.add(mid)
             unique_matches.append(m)
 
-    print(f"\n📊 Total unique matches: {len(unique_matches)}")
+    # Keep only scheduled live events. Drop 24/7 channels and always-on TV
+    # channels such as NFL Network, CNN and the 24/7 show streams.
+    unique_matches = [match for match in unique_matches if is_live_event(match)]
+
+    print(f"\n📊 Total live events: {len(unique_matches)}")
     print("=" * 50)
     print("Resolving playable streams...")
     now_epoch = int(time.time())
     resolver_events = [
         match for match in unique_matches if is_current_or_soon(match, now_epoch)
     ]
-
-    def is_always_live(event):
-        return (
-            event.get("always_live") in (True, 1, "1")
-            or event.get("tag") == "24/7 channel"
-        )
-
-    # Resolve live and upcoming sports events first. 24/7 channels come after
-    # them so they cannot use up the resolver budget.
-    resolver_events.sort(
-        key=lambda event: (
-            1 if is_always_live(event) else 0,
-            int(event.get("starts_at") or 0),
-        )
-    )
+    resolver_events.sort(key=lambda event: int(event.get("starts_at") or 0))
     resolver_events = resolver_events[:MAX_EMBED_EVENTS]
     print(
         f"Attempting EmbedIndia resolution for up to {len(resolver_events)} "
@@ -351,8 +361,7 @@ def generate_playlist():
 
     if total_channels == 0:
         raise RuntimeError(
-            "PPV catalog contains no direct HLS URLs (only embed sources); "
-            "leaving playlist.m3u unchanged"
+            "No live event streams were resolved; leaving playlist.m3u unchanged"
         )
 
     # Save playlist

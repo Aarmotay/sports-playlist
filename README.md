@@ -10,7 +10,8 @@ https://raw.githubusercontent.com/Aarmotay/sports-playlist/main/playlist.m3u
 
 ## ✨ Features
 
-- 📺 Events loaded from the PPV catalog API
+- 📺 Live events loaded from the PPV catalog API
+- 🚫 24/7 channels and always-on TV channels are excluded
 - 🎯 Current/upcoming embed events are resolved through PPV's EmbedIndia player flow
 - 🔗 Direct HLS URLs are written to the playlist for IPTV playback testing
 - 🚫 Ad-free streams only
