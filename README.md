@@ -1,6 +1,6 @@
-# 🏆 Streamed Sports Live Playlist
+# 🏆 PPV Sports Live Playlist
 
-Auto-updated sports M3U playlist from streamed.pk
+Auto-updated sports M3U playlist from ppv.st
 
 ## 📺 Playlist URL
 

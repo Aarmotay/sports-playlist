@@ -3,13 +3,13 @@ import json
 import time
 from datetime import datetime
 
-BASE_URL = "https://streamed.pk/api"
+BASE_URL = "https://ppv.st/api"
 HEADERS = {
     "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-    "Referer": "https://streamed.pk/",
+    "Referer": "https://ppv.st/",
     "Accept": "application/json, text/plain, */*",
     "Accept-Language": "en-US,en;q=0.9",
-    "Origin": "https://streamed.pk",
+    "Origin": "https://ppv.st",
 }
 
 # Ad domains block list
@@ -27,12 +27,12 @@ def is_ad_url(url):
 def get_poster_url(poster):
     """Poster URL fix করো"""
     if not poster:
-        return "https://streamed.pk/favicon.ico"
+        return "https://ppv.st/favicon.ico"
     if poster.startswith('http'):
         return poster
     if poster.startswith('/api/'):
-        return f"https://streamed.pk{poster}"
-    return f"https://streamed.pk/api/images/proxy/{poster}"
+        return f"https://ppv.st{poster}"
+    return f"https://ppv.st/api/images/proxy/{poster}"
 
 def get_streams(source, match_id, retry=2):
     """একটা match এর stream URLs বের করো"""
@@ -91,9 +91,9 @@ def get_matches(endpoint):
 def generate_playlist():
     now = datetime.utcnow().strftime("%Y-%m-%d %H:%M UTC")
     playlist = f"""#EXTM3U
-#PLAYLIST: Streamed Sports Live
+#PLAYLIST: PPV Sports Live
 # Auto-generated: {now}
-# Source: streamed.pk
+# Source: ppv.st
 # Ad-free playlist
 
 """
@@ -204,7 +204,7 @@ def generate_playlist():
                 referer = (
                     stream.get('referer') or
                     stream.get('Referer') or
-                    "https://streamed.pk/"
+                    "https://ppv.st/"
                 )
 
                 channel_name = f"{title}"
