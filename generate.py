@@ -6,7 +6,7 @@ import subprocess
 import time
 from datetime import datetime, timezone
 from pathlib import Path
-from urllib.parse import urlparse
+from urllib.parse import urljoin, urlparse
 
 API_BASES = (
     "https://api.ppv.st/api",
@@ -196,6 +196,123 @@ def resolve_embed(embed_url):
     )
     return hls_url, stream_referer
 
+def fetch_hls_playlist(url, referer):
+    """Fetch one HLS playlist and return raw details for diagnostics."""
+    parsed = urlparse(referer or "")
+    headers = {
+        "User-Agent": HEADERS["User-Agent"],
+        "Accept": "*/*",
+        "Referer": referer or "https://embedindia.st/",
+        "Origin": f"{parsed.scheme}://{parsed.netloc}" if parsed.netloc else "https://embedindia.st",
+    }
+    info = {
+        "request_url": url,
+        "final_url": None,
+        "status": None,
+        "content_type": None,
+        "server": None,
+        "bytes": 0,
+        "elapsed_ms": None,
+        "has_extm3u": False,
+        "line_count": 0,
+        "body_preview": "",
+        "error": None,
+    }
+    started = time.time()
+    try:
+        res = requests.get(url, headers=headers, timeout=20, allow_redirects=True)
+        info["elapsed_ms"] = int((time.time() - started) * 1000)
+        info["status"] = res.status_code
+        info["final_url"] = res.url
+        info["content_type"] = res.headers.get("Content-Type")
+        info["server"] = res.headers.get("Server")
+        info["bytes"] = len(res.content)
+        text = res.text or ""
+        info["has_extm3u"] = text.lstrip().startswith("#EXTM3U")
+        info["line_count"] = sum(
+            1 for line in text.splitlines() if line.strip() and not line.strip().startswith("#")
+        )
+        info["body_preview"] = " ".join(text.split())[:240]
+        info["_text"] = text
+    except requests.RequestException as error:
+        info["elapsed_ms"] = int((time.time() - started) * 1000)
+        info["error"] = f"{type(error).__name__}: {error}"
+    return info
+
+def check_hls_stream(url, referer):
+    """Validate an HLS URL: master playlist plus its first child playlist."""
+    master = fetch_hls_playlist(url, referer)
+    result = {"master": master, "variant": None, "valid": False, "reason": None}
+    if master["error"]:
+        result["reason"] = f"request failed: {master['error']}"
+    elif master["status"] != 200:
+        result["reason"] = f"HTTP {master['status']}"
+    elif not master["has_extm3u"]:
+        result["reason"] = "response is not an #EXTM3U playlist"
+    elif master["line_count"] == 0:
+        result["reason"] = "playlist has no variant or segment lines"
+    else:
+        text = master.get("_text", "")
+        if "#EXT-X-STREAM-INF" in text:
+            first_line = next(
+                line.strip()
+                for line in text.splitlines()
+                if line.strip() and not line.strip().startswith("#")
+            )
+            variant_url = urljoin(master["final_url"] or url, first_line)
+            variant = fetch_hls_playlist(variant_url, referer)
+            result["variant"] = variant
+            if variant["error"]:
+                result["reason"] = f"variant request failed: {variant['error']}"
+            elif variant["status"] != 200:
+                result["reason"] = f"variant HTTP {variant['status']}"
+            elif not variant["has_extm3u"]:
+                result["reason"] = "variant response is not an #EXTM3U playlist"
+            elif variant["line_count"] == 0:
+                result["reason"] = "variant playlist has no segment lines"
+            else:
+                result["valid"] = True
+        else:
+            result["valid"] = True
+    master.pop("_text", None)
+    if result["variant"]:
+        result["variant"].pop("_text", None)
+    return result
+
+def log_hls_check(title, label, result):
+    """Print detailed HLS diagnostics for one stream."""
+    tag = f"{title} [{label or 'Main'}]"
+    master = result["master"]
+    print(f"  [HLS-TEST] {'PASS' if result['valid'] else 'FAIL'} {tag}")
+    print(
+        "    master: status={} bytes={} time={}ms type={} server={} extm3u={} lines={}".format(
+            master["status"], master["bytes"], master["elapsed_ms"],
+            master["content_type"], master["server"], master["has_extm3u"], master["line_count"],
+        )
+    )
+    print(f"    url: {master['request_url']}")
+    if master["final_url"] and master["final_url"] != master["request_url"]:
+        print(f"    final: {master['final_url']}")
+    if master["error"]:
+        print(f"    error: {master['error']}")
+    if master["body_preview"]:
+        print(f"    body: {master['body_preview']!r}")
+    variant = result.get("variant")
+    if variant:
+        print(
+            "    variant: status={} bytes={} time={}ms type={} extm3u={} lines={}".format(
+                variant["status"], variant["bytes"], variant["elapsed_ms"],
+                variant["content_type"], variant["has_extm3u"], variant["line_count"],
+            )
+        )
+        print(f"    variant url: {variant['request_url']}")
+        if variant["error"]:
+            print(f"    variant error: {variant['error']}")
+        if variant["body_preview"]:
+            print(f"    variant body: {variant['body_preview']!r}")
+    if not result["valid"]:
+        print(f"    reason: {result['reason']}")
+
 def is_247_channel(event):
     """Return True for always-on channels and 24/7 streams."""
     if not isinstance(event, dict):
@@ -291,6 +408,9 @@ def generate_playlist():
     seen_urls = set()
     total_channels = 0
     total_matches = 0
+    total_checks = 0
+    failed_checks = 0
+    validate_hls = os.environ.get("PPV_VALIDATE_HLS", "1") != "0"
 
     print(f"🚀 Starting playlist generation at {now}")
     print("=" * 50)
@@ -347,6 +467,14 @@ def generate_playlist():
                 continue
 
             seen_urls.add(hls_url)
+            if validate_hls:
+                check = check_hls_stream(hls_url, referer or HEADERS["Referer"])
+                log_hls_check(title, label, check)
+                total_checks += 1
+                if not check["valid"]:
+                    failed_checks += 1
+                    continue
+
             channel_name = f"{title} [{label}]" if label and len(hls_sources) > 1 else title
             playlist += (
                 f'#EXTINF:-1 tvg-logo="{poster}" group-title="{category}", {channel_name}\n'
@@ -361,7 +489,9 @@ def generate_playlist():
 
     if total_channels == 0:
         raise RuntimeError(
-            "No live event streams were resolved; leaving playlist.m3u unchanged"
+            "No playable live event streams were found "
+            f"({total_checks} HLS checks, {failed_checks} failed); "
+            "leaving playlist.m3u unchanged"
         )
 
     # Save playlist
@@ -372,6 +502,7 @@ def generate_playlist():
     print(f"✅ DONE!")
     print(f"   Matches: {total_matches}")
     print(f"   Channels: {total_channels}")
+    print(f"   HLS checks: {total_checks} ({failed_checks} failed)")
     print(f"   Saved: playlist.m3u")
     print("=" * 50)
 
