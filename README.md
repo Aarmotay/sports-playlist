@@ -1,6 +1,6 @@
-# 🏆 PPV Sports Live Playlist
+# 🏆 Sports Live Playlist
 
-Auto-updated sports M3U playlist from ppv.st and SportsBite
+Auto-updated sports M3U playlist from SportsBite
 
 ## 📺 Playlist URL
 
@@ -10,16 +10,16 @@ https://raw.githubusercontent.com/Aarmotay/sports-playlist/main/playlist.m3u
 
 ## ✨ Features
 
-- 📺 Live events loaded from the PPV catalog API and the SportsBite API
+- 📺 Live events loaded from the SportsBite API
 - 🚫 24/7 channels and always-on TV channels are excluded
-- 🎯 Current/upcoming embed events are resolved through PPV's EmbedIndia player flow
 - 🏟️ SportsBite live events use the master HLS link from the selfhost embed (atob path decoded)
+- 🔁 Streams that answer 503 "channel warming" are checked again before they are dropped
 - 🔗 Direct HLS URLs are written to the playlist for IPTV playback testing
 - 🚫 Ad-free streams only
 - 🔄 Auto-updates every 30 minutes
 - 📱 Works with any IPTV player
 
-The workflow extracts expiring HLS URLs from current/upcoming event embeds every 30 minutes. It does not proxy or rewrite media segments; playback compatibility depends on the IPTV player's support for the upstream stream format and headers.
+The workflow resolves HLS URLs every 30 minutes. It does not proxy or rewrite media segments; playback compatibility depends on the IPTV player's support for the upstream stream format and headers.
 
 ## 🏅 Sports Categories
 
@@ -41,10 +41,6 @@ Run locally:
 pip install requests
 python generate.py
 ```
-
-The generator needs Node.js and the pinned resolver files that the GitHub Actions
-workflow downloads into `.ppv-resolver`. Copy the "Download pinned PPV
-EmbedIndia resolver" step from `.github/workflows/main.yml` before the local run.
 
 ## ⏱️ Update Schedule
 

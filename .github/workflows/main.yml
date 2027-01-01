@@ -21,38 +21,11 @@ jobs:
         with:
           python-version: '3.11'
 
-      - name: Set up Node.js
-        uses: actions/setup-node@v7
-        with:
-          node-version: '22'
-
-      - name: Download pinned PPV EmbedIndia resolver
-        run: |
-          set -euo pipefail
-          base="https://raw.githubusercontent.com/rajhodedara/live-sport-plugin/61d8207352a9ac1335e8f468c5760c198c766ac8/src"
-          mkdir -p .ppv-resolver/src/providers .ppv-resolver/src/services
-          curl -fsSL "$base/providers/run_gasm_india.js" -o .ppv-resolver/src/providers/run_gasm_india.js
-          curl -fsSL "$base/providers/gasm_india.js" -o .ppv-resolver/src/providers/gasm_india.js
-          curl -fsSL "$base/providers/gasm.wasm" -o .ppv-resolver/src/providers/gasm.wasm
-          curl -fsSL "$base/providers/PpvStWasmExit.js" -o .ppv-resolver/src/providers/PpvStWasmExit.js
-          cd .ppv-resolver/src/providers
-          printf '%s  %s\n' \
-            '02ba151b88245dac75100c7097ed16e6a4097d55fd9b0228ad42ff44ad8eb0b0' run_gasm_india.js \
-            '551a6bd338b032a0240977bfcad8b28fc4413cd15c0ada212d094f501c5eebce' gasm_india.js \
-            '9f467ba46e9890b2c5855cda60ca331e769f5b76a0a6da7a07bff10f6f1c0401' gasm.wasm \
-            'a3253b065a184efc983b581be339b34c4ba8ccaecb1466a95612eeff08b01a60' PpvStWasmExit.js \
-            | sha256sum --check
-          cd "$GITHUB_WORKSPACE"
-          cp ci/ppv_resolver/impitClient.js .ppv-resolver/src/impitClient.js
-          cp ci/ppv_resolver/ProviderOutbound.js .ppv-resolver/src/services/ProviderOutbound.js
-
       - name: Install dependencies
         run: pip install requests
 
       - name: Generate playlist
         run: python generate.py
-        env:
-          PPV_RESOLVER_SCRIPT: ${{ github.workspace }}/.ppv-resolver/src/providers/run_gasm_india.js
 
       - name: Commit and push
         run: |
