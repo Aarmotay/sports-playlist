@@ -1,23 +1,8 @@
 #EXTM3U
 #PLAYLIST: PPV Sports Live
-# Auto-generated: 2027-01-01 19:29 UTC
+# Auto-generated: 2027-01-01 21:14 UTC
 # Sources: ppv.st, sportsbite.org
 # Ad-free playlist
-
-#EXTINF:-1 tvg-logo="https://sportsbite.org/img/c/b29f61c0d14a7c88923c584099b0c9f9a0e30cbe.webp" group-title="AMERICAN-FOOTBALL", Iowa Hawkeyes vs Notre Dame Fighting Irish [Server 1]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://sportsbite.org/
-https://embed.sportsbite.org/k/gyx1--mrUi1l3aNSAFki-CXOOCOK61vdwbXFozScv0sF1UI5cMs
-
-#EXTINF:-1 tvg-logo="https://sportsbite.org/img/c/b29f61c0d14a7c88923c584099b0c9f9a0e30cbe.webp" group-title="AMERICAN-FOOTBALL", Iowa Hawkeyes vs Notre Dame Fighting Irish [Server 2]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://sportsbite.org/
-https://embed.sportsbite.org/k/ZcIZfF7Cu1N1f-l0VJaUxxJ69HywOS689kDTFPbqMZJgJjgUxsI
-
-#EXTINF:-1 tvg-logo="https://sportsbite.org/img/c/adfe3a7721b103a0a8ff35e70425c6073cba92a4.webp" group-title="FOOTBALL", Burnley vs. Sheffield United [Server 1]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://sportsbite.org/
-https://embed.sportsbite.org/k/ntp0vJnJbLgDBmtdTUoWMBy60r2S8BeF9M8E4BXnmke_8-Hh4FY
 
 #EXTINF:-1 tvg-logo="https://sportsbite.org/img/c/f6d781c2beecfbf60a3db86fa9be8223c5855256.webp" group-title="HOCKEY", Florida Panthers vs. Nashville Predators [Server 1]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
@@ -28,4 +13,54 @@ https://embed.sportsbite.org/k/3xsRE9N3nUPTulzPBocOtFkZR4LyrqGPiyF1o9vBf5h6-xRiV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://sportsbite.org/
 https://embed.sportsbite.org/k/RHI1EBR7Xc2o6L1BHdJ2B4_ppWl22ZuIMPSUkHVWjjuR18VeJqU
+
+#EXTINF:-1 tvg-logo="https://sportsbite.org/img/c/5abc49accc78325c7fda12048980c4f1b39cc575.webp" group-title="FOOTBALL", Leeds United vs. Everton [Server 1]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://sportsbite.org/
+https://embed.sportsbite.org/k/KECVM8_VLfosT5N2wwTXtCj9lpSmT2b5HwF6WHavVJCZPNgHkKQ
+
+#EXTINF:-1 tvg-logo="https://sportsbite.org/img/c/5abc49accc78325c7fda12048980c4f1b39cc575.webp" group-title="FOOTBALL", Leeds United vs. Everton [Server 2]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://sportsbite.org/
+https://embed.sportsbite.org/k/soE1rNwRuRWXHLPjCww0QRMz70ba9wtsExkkaBchEdAmaHSvkt0
+
+#EXTINF:-1 tvg-logo="https://sportsbite.org/img/c/5abc49accc78325c7fda12048980c4f1b39cc575.webp" group-title="FOOTBALL", Leeds United vs. Everton [Server 3]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://sportsbite.org/
+https://embed.sportsbite.org/k/927f0jhZDfYfCm8U_Ye2f_dge-gOWVy5JXRGF9zlLNIUV9imKZA
+
+#EXTINF:-1 tvg-logo="https://sportsbite.org/img/c/a3e88925b5cc9e94976f001a6b957462275960f1.webp" group-title="HOCKEY", Boston Bruins vs. Chicago Blackhawks [Server 1]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://sportsbite.org/
+https://embed.sportsbite.org/k/X-fEpPQRV14wG7GbmJbHuKFlPrQLGJxEq3S2ufgfeSypMotCFus
+
+#EXTINF:-1 tvg-logo="https://sportsbite.org/img/c/a3e88925b5cc9e94976f001a6b957462275960f1.webp" group-title="HOCKEY", Boston Bruins vs. Chicago Blackhawks [Server 2]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://sportsbite.org/
+https://embed.sportsbite.org/k/KcXcTqbjkftH5KNn5rDso-SjT4WWPDyxiG05MLUMnKxD_OCoEGI
+
+#EXTINF:-1 tvg-logo="https://sportsbite.org/img/c/b69fe9e7592371c62f921e4f3059b3f63b8ca5db.webp" group-title="HOCKEY", New Jersey Devils vs. Anaheim Ducks
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://sportsbite.org/
+https://embed.sportsbite.org/k/0wdqC2VJuRr0b1Vmxf3EMUc39hz-uwxzQgylm5qqHpyRrnQz5-4
+
+#EXTINF:-1 tvg-logo="https://sportsbite.org/img/c/1608a98d6c10bd31070ef8a9ba93fbb87e3ddc57.webp" group-title="AMERICAN-FOOTBALL", BYU Cougars vs Georgia Bulldogs [Server 1]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://sportsbite.org/
+https://embed.sportsbite.org/k/k8OLD87oH1q-phgmqMRn63MPrVE0ZjVL5csU4lIquq72dW8oqgw
+
+#EXTINF:-1 tvg-logo="https://sportsbite.org/img/c/1608a98d6c10bd31070ef8a9ba93fbb87e3ddc57.webp" group-title="AMERICAN-FOOTBALL", BYU Cougars vs Georgia Bulldogs [Server 2]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://sportsbite.org/
+https://embed.sportsbite.org/k/UuVpGh10UnzLwaEmUFw5QPKeaag66KUpG0tkpUND1ZzkgnNseaY
+
+#EXTINF:-1 tvg-logo="https://sportsbite.org/img/c/1608a98d6c10bd31070ef8a9ba93fbb87e3ddc57.webp" group-title="AMERICAN-FOOTBALL", BYU Cougars vs Georgia Bulldogs [Server 3]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://sportsbite.org/
+https://embed.sportsbite.org/k/y93pAqw6lFYY3yobsNo9ldR-LQUXTO_2PFNW7NZ0KG6IZNTNXr4
+
+#EXTINF:-1 tvg-logo="https://sportsbite.org/img/c/2688d89e40c7c45f0397c685d233d7be533ea2b0.webp" group-title="HOCKEY", Philadelphia Flyers vs. San Jose Sharks
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://sportsbite.org/
+https://embed.sportsbite.org/k/URtrQi0eowLlIWeQ5Q44bZpXXPj459O1nlAXPQ_gTC3CzUC9s7w
 
