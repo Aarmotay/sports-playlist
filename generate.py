@@ -1,4 +1,5 @@
 import requests
+import base64
 import json
 import os
 import re
@@ -33,6 +34,14 @@ AD_DOMAINS = [
     "adserver", "adnetwork", "advertisement",
 ]
 EMBED_HOSTS = {"taifood-blog.asia", "embedindia.st", "embedindia.com", "streamer.st"}
+SPORTSBITE_API = "https://sportsbite.org/api/schedule"
+SPORTSBITE_REFERER = "https://sportsbite.org/"
+SPORTSBITE_HEADERS = {
+    "User-Agent": HEADERS["User-Agent"],
+    "Referer": SPORTSBITE_REFERER,
+    "Origin": "https://sportsbite.org",
+    "Accept": "application/json, text/plain, */*",
+}
 MAX_EMBED_EVENTS = 60
 MAX_EMBEDS_PER_EVENT = 2
 
@@ -195,6 +204,110 @@ def resolve_embed(embed_url):
         else referer
     )
     return hls_url, stream_referer
+
+def resolve_sportsbite_stream(embed_url):
+    """Decode a SportsBite selfhost embed into its master HLS URL."""
+    try:
+        parsed = urlparse(embed_url)
+    except ValueError:
+        return None
+    if parsed.scheme not in ("http", "https") or "/selfhost/" not in parsed.path:
+        print("  Skipping unsupported SportsBite embed URL")
+        return None
+
+    raw_url = embed_url + ("&" if "?" in embed_url else "?") + "raw=1"
+    headers = {
+        "User-Agent": HEADERS["User-Agent"],
+        "Referer": SPORTSBITE_REFERER,
+        "Accept": "text/html,*/*",
+    }
+    try:
+        res = requests.get(raw_url, headers=headers, timeout=20, allow_redirects=True)
+    except requests.RequestException as error:
+        print(f"  SportsBite embed error: {error}")
+        return None
+    if res.status_code != 200:
+        print(f"  SportsBite embed HTTP {res.status_code}")
+        return None
+
+    match = re.search(r'atob\(\s*["\']([^"\']+)["\']\s*\)', res.text or "")
+    if not match:
+        print("  SportsBite embed had no atob path")
+        return None
+    try:
+        path = base64.b64decode(match.group(1)).decode("utf-8").strip()
+    except (ValueError, UnicodeDecodeError):
+        print("  SportsBite embed path was not valid base64")
+        return None
+    if not path.startswith("http") and not path.startswith("/"):
+        path = "/" + path
+
+    hls_url = urljoin(f"{parsed.scheme}://{parsed.netloc}/", path)
+    if is_ad_url(hls_url):
+        return None
+    return hls_url
+
+def get_sportsbite_matches():
+    """Fetch SportsBite live events with selfhost player embeds."""
+    matches = []
+    page = 1
+    while page <= 5:
+        try:
+            res = requests.get(
+                SPORTSBITE_API,
+                params={"status": "live", "limit": 100, "page": page},
+                headers=SPORTSBITE_HEADERS,
+                timeout=15,
+            )
+            res.raise_for_status()
+            payload = res.json()
+        except (requests.RequestException, ValueError) as error:
+            print(f"  SportsBite catalog error: {error}")
+            break
+
+        events = payload.get("events") if isinstance(payload, dict) else None
+        if not isinstance(events, list):
+            break
+
+        for event in events:
+            if not isinstance(event, dict):
+                continue
+            streams = []
+            for stream in event.get("streams") or []:
+                if not isinstance(stream, dict):
+                    continue
+                embed_url = stream.get("embed_url") or ""
+                if not embed_url.startswith(("http://", "https://")):
+                    continue
+                if "/selfhost/" not in urlparse(embed_url).path:
+                    continue
+                label = stream.get("name") or stream.get("quality") or "SportsBite"
+                streams.append((label, embed_url))
+            if not streams:
+                continue
+
+            teams = event.get("teams") or {}
+            home = teams.get("home") or {}
+            tournament = event.get("tournament") or {}
+            poster = home.get("logo") or tournament.get("logo") or "https://sportsbite.org/favicon.ico"
+            matches.append({
+                "id": f"sb_{event.get('id') or event.get('slug')}",
+                "_source": "sportsbite",
+                "name": event.get("title") or "Live Event",
+                "category": event.get("sport") or "sports",
+                "poster": poster,
+                "starts_at": int((event.get("timestamp") or 0) // 1000),
+                "ends_at": 0,
+                "always_live": False,
+                "_sportsbite_streams": streams,
+            })
+
+        pagination = payload.get("pagination") or {}
+        if page >= int(pagination.get("pages") or 1):
+            break
+        page += 1
+
+    return matches
 
 def fetch_hls_playlist(url, referer):
     """Fetch one HLS playlist and return raw details for diagnostics."""
@@ -401,7 +514,7 @@ def generate_playlist():
     playlist = f"""#EXTM3U
 #PLAYLIST: PPV Sports Live
 # Auto-generated: {now}
-# Source: ppv.st
+# Sources: ppv.st, sportsbite.org
 # Ad-free playlist
 
 """
@@ -416,9 +529,11 @@ def generate_playlist():
     print("=" * 50)
 
     all_matches = get_matches()
-    print(f"📺 Catalog: {len(all_matches)} events found")
+    sportsbite_matches = get_sportsbite_matches()
+    print(f"📺 Catalog: {len(all_matches)} PPV events, {len(sportsbite_matches)} SportsBite live events")
+    all_matches = all_matches + sportsbite_matches
     if not all_matches:
-        raise RuntimeError("PPV catalog was empty; leaving playlist.m3u unchanged")
+        raise RuntimeError("Catalogs were empty; leaving playlist.m3u unchanged")
 
     # Duplicate remove
     seen_ids = set()
@@ -443,7 +558,7 @@ def generate_playlist():
     resolver_events.sort(key=lambda event: int(event.get("starts_at") or 0))
     resolver_events = resolver_events[:MAX_EMBED_EVENTS]
     print(
-        f"Attempting EmbedIndia resolution for up to {len(resolver_events)} "
+        f"Attempting stream resolution for up to {len(resolver_events)} "
         f"current/upcoming events"
     )
 
@@ -453,7 +568,13 @@ def generate_playlist():
         category = match.get("category", "sports").upper()
         poster = get_poster_url(match.get("poster", ""))
         hls_sources = extract_hls_sources(match)
-        if match.get("id") in resolver_event_ids:
+        if match.get("_source") == "sportsbite":
+            for label, embed_url in match.get("_sportsbite_streams") or []:
+                print(f"  Resolving {title} [{label}]")
+                hls_url = resolve_sportsbite_stream(embed_url)
+                if hls_url:
+                    hls_sources.append((label, hls_url, SPORTSBITE_REFERER))
+        elif match.get("id") in resolver_event_ids:
             embeds = extract_embed_sources(match)[:MAX_EMBEDS_PER_EVENT]
             for label, embed_url in embeds:
                 print(f"  Resolving {title} [{label or 'Main'}]")
