@@ -1,81 +1,91 @@
 #EXTM3U
 #PLAYLIST: PPV Sports Live
-# Auto-generated: 2027-01-02 15:07 UTC
+# Auto-generated: 2027-01-02 20:13 UTC
 # Sources: ppv.st, sportsbite.org
 # Ad-free playlist
 
-#EXTINF:-1 tvg-logo="https://sportsbite.org/img/c/1bcf65b93eea473b2850b706fff20b4aeb745a40.webp" group-title="FOOTBALL", Fiorentina vs. Lazio [Server 1]
+#EXTINF:-1 tvg-logo="https://sportsbite.org/img/c/bd676f06006c81a82bea805920388568d63af0cf.webp" group-title="AMERICAN-FOOTBALL", Oklahoma Sooners vs Wisconsin Badgers [Server 1]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://sportsbite.org/
-https://embed.sportsbite.org/k/9cbRiOkfJjfpMFORLO2ePf9BYF5T-aDs8epIg0kM0SEVoEY__NY
+https://embed.sportsbite.org/k/b8auwmQYFRB-SXUpnAAb8_UqSVt2XY_uzX87LwDUVidwRrBIoGs
 
-#EXTINF:-1 tvg-logo="https://sportsbite.org/img/c/1bcf65b93eea473b2850b706fff20b4aeb745a40.webp" group-title="FOOTBALL", Fiorentina vs. Lazio [Server 2]
+#EXTINF:-1 tvg-logo="https://sportsbite.org/img/c/bd676f06006c81a82bea805920388568d63af0cf.webp" group-title="AMERICAN-FOOTBALL", Oklahoma Sooners vs Wisconsin Badgers [Server 2]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://sportsbite.org/
-https://embed.sportsbite.org/k/3-4WMochniTxxY--ubm4XMBsPrgFR3U33EGCBcENc24uf48rGtk
+https://embed.sportsbite.org/k/Bi1mrOLhqkFqlQvwGhv2qlLV2GSbDJb8WneL3Zre_suEQQWDvbY
 
-#EXTINF:-1 tvg-logo="https://sportsbite.org/img/c/8a2e69de0f82da6dbadd8ebd3bac386d55b8b5e0.webp" group-title="FOOTBALL", Torino vs. Venezia [Server 1]
+#EXTINF:-1 tvg-logo="https://sportsbite.org/img/c/45c0d19143444bfd3b4319c3b61312651da3b242.webp" group-title="HOCKEY", Montreal Canadiens vs. Florida Panthers [Server 1]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://sportsbite.org/
-https://embed.sportsbite.org/k/nq99OYgsmag2n-uusgDdfdvigo2fKY-oB-ChIN0PCQSg3O8FU84
+https://embed.sportsbite.org/k/gZX1j8UG_XX5VNTGOlyXYTqJkkE6e7VFytKzv2flSvbK0DCYH90
 
-#EXTINF:-1 tvg-logo="https://sportsbite.org/img/c/e0e591eea6b9b93d8c5463a9f33d1fc69c0c92d6.webp" group-title="FOOTBALL", Arsenal vs. Ipswich Town [Server 1]
+#EXTINF:-1 tvg-logo="https://sportsbite.org/img/c/45c0d19143444bfd3b4319c3b61312651da3b242.webp" group-title="HOCKEY", Montreal Canadiens vs. Florida Panthers [Server 2]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://sportsbite.org/
-https://embed.sportsbite.org/k/zMsIsg1dRxg-dqP_JsMiYLK84PtMh8-rFnE0bQ5gfjlF-9jrZ04
+https://embed.sportsbite.org/k/X_G0gfnUw-aMdjnJxBL6Z2hbJ_IWNf595RRlaAyUoSaOrb6ZVcs
 
-#EXTINF:-1 tvg-logo="https://sportsbite.org/img/c/e0e591eea6b9b93d8c5463a9f33d1fc69c0c92d6.webp" group-title="FOOTBALL", Arsenal vs. Ipswich Town [Server 2]
+#EXTINF:-1 tvg-logo="https://sportsbite.org/img/c/69089ccf3a3f38b11de7499f2dcef93f3504ae3b.webp" group-title="BASKETBALL", Cleveland Cavaliers vs. Charlotte Hornets [Server 1]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://sportsbite.org/
-https://embed.sportsbite.org/k/glMpyIvAmn1dxLNjWKBDDiNEtCDuxYamo5QfDCkuciOct5oHmqE
+https://embed.sportsbite.org/k/zSYbxifvd8O1CEz0OfIqtJyXvxhDCmo8CqY2-e71jtHlCkkGNa8
 
-#EXTINF:-1 tvg-logo="https://sportsbite.org/favicon.ico" group-title="FOOTBALL", Goal Rush
+#EXTINF:-1 tvg-logo="https://sportsbite.org/img/c/69089ccf3a3f38b11de7499f2dcef93f3504ae3b.webp" group-title="BASKETBALL", Cleveland Cavaliers vs. Charlotte Hornets [Server 2]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://sportsbite.org/
-https://embed.sportsbite.org/k/VmG9AW2DVcsiVCr33n_525V-I7ieY9YuoZUE5gQJgcnJyb73huo
+https://embed.sportsbite.org/k/9jMSahIiZXxM8yXUtf3hMH8CqP15XLFEkwVh7vIEFRF_7czoUWg
 
-#EXTINF:-1 tvg-logo="https://sportsbite.org/img/c/af9ac5673a48893b02db3a58dbaec749c3617609.webp" group-title="FOOTBALL", Nottingham Forest vs. Fulham [Server 1]
+#EXTINF:-1 tvg-logo="https://sportsbite.org/img/c/85bf0d079a424d6819be82a8fc03d11066ef284f.webp" group-title="FOOTBALL", Monza vs. AC Milan [Server 1]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://sportsbite.org/
-https://embed.sportsbite.org/k/W8_auNI8vhBKcr0nd1K9iY3rwF7ztCPPHWdb1rkyQdjc4ZYJKuk
+https://embed.sportsbite.org/k/g9WFcSp73zyZfFSDQyrcv0TV35USCzVUL3NWoo-vSV96PTF_9H0
 
-#EXTINF:-1 tvg-logo="https://sportsbite.org/img/c/af9ac5673a48893b02db3a58dbaec749c3617609.webp" group-title="FOOTBALL", Nottingham Forest vs. Fulham [Server 2]
+#EXTINF:-1 tvg-logo="https://sportsbite.org/img/c/85bf0d079a424d6819be82a8fc03d11066ef284f.webp" group-title="FOOTBALL", Monza vs. AC Milan [Server 2]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://sportsbite.org/
-https://embed.sportsbite.org/k/q8mKdOT1zY2ZG0_xfKAyuLxmBVhG0SCbPeL8Lu4xlK1hWKabGP0
+https://embed.sportsbite.org/k/cSKmOrA_X1t6JLapK4ktoz_kqxsCMfLtmWm9oo_FO4jn8IV7WjA
 
-#EXTINF:-1 tvg-logo="https://sportsbite.org/img/c/6cf427de5a143ed9d403c9d5ab31071e688eedfb.webp" group-title="FOOTBALL", Liverpool vs. Coventry City [Server 1]
+#EXTINF:-1 tvg-logo="https://sportsbite.org/img/c/972b7ec7c4f6633a898482cea2ea8b7645ffb589.webp" group-title="FOOTBALL", Lorient vs. AJ Auxerre
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://sportsbite.org/
-https://embed.sportsbite.org/k/AfKolRW9f3EBKp2Fei-u_8ZE0C0uQHcaMtMW2DPIx_dQ-QzA2Jw
+https://embed.sportsbite.org/k/XxocGb-CNiSxnz5ecpP9DdM3aTNfrvqTS8i2PMy32EEBhwLUzAo
 
-#EXTINF:-1 tvg-logo="https://sportsbite.org/img/c/6cf427de5a143ed9d403c9d5ab31071e688eedfb.webp" group-title="FOOTBALL", Liverpool vs. Coventry City [Server 2]
+#EXTINF:-1 tvg-logo="https://sportsbite.org/img/c/b777b18aed19f1b4e798ff61b440b5b6f745bf95.webp" group-title="FOOTBALL", Espanyol vs. Barcelona [Server 1]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://sportsbite.org/
-https://embed.sportsbite.org/k/bB1nEiHk8usgBn47CIyvg4nW3_Th8o-AWuTAhJd0LM9ub7N_y2s
+https://embed.sportsbite.org/k/lWnb5WqiNXU6nk_2h9UaIakiwPV7zd0dksbP2RhLLwZsVCU5grQ
 
-#EXTINF:-1 tvg-logo="https://sportsbite.org/img/c/4f5b6645ba510f2baae0040054d870ff7ba06391.webp" group-title="FOOTBALL", Sunderland vs. Hull City [Server 1]
+#EXTINF:-1 tvg-logo="https://sportsbite.org/img/c/b777b18aed19f1b4e798ff61b440b5b6f745bf95.webp" group-title="FOOTBALL", Espanyol vs. Barcelona [Server 2]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://sportsbite.org/
-https://embed.sportsbite.org/k/nBsD0g1F0LSIL9BDEEAHJRoP2xnxgIsKQrXTp_unt-0v3qXF9Nw
+https://embed.sportsbite.org/k/3iKj1rHvnh2H2q9Np2_6CZ79r3l9U9aa7KSU8Mhyx5f24KcbSn4
 
-#EXTINF:-1 tvg-logo="https://sportsbite.org/img/c/4f5b6645ba510f2baae0040054d870ff7ba06391.webp" group-title="FOOTBALL", Sunderland vs. Hull City [Server 2]
+#EXTINF:-1 tvg-logo="https://sportsbite.org/img/c/b777b18aed19f1b4e798ff61b440b5b6f745bf95.webp" group-title="FOOTBALL", Espanyol vs. Barcelona [Server 3]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://sportsbite.org/
-https://embed.sportsbite.org/k/q_G_BNUg5NoEE2-PaiZkAcG1CTlj54TUMC2I-xNrE75OygxhcYw
+https://embed.sportsbite.org/k/nYiaxCRJH_GqJQq1N_pWwDGV-DNEdOePN1WTBMZcJlEWGdGVhDY
 
-#EXTINF:-1 tvg-logo="https://sportsbite.org/img/c/bfcdfe2303ea5ebc8d2d176fec614927e7c2f4a0.webp" group-title="FOOTBALL", Brentford vs. Crystal Palace [Server 1]
+#EXTINF:-1 tvg-logo="https://sportsbite.org/img/c/fef82e01b031246e67207ef022092df176de2eb7.webp" group-title="FOOTBALL", Toulouse vs. Angers [Server 1]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://sportsbite.org/
-https://embed.sportsbite.org/k/k8wtqz6imdik7xrZlpkrmPU_cPU7XNIR874z3B3UERGEat6vgjU
+https://embed.sportsbite.org/k/zhEkLzb7UA7pa84cxYC-ib4-OIsiVG7KE08KwuuXO3gIZuvy5yQ
 
-#EXTINF:-1 tvg-logo="https://sportsbite.org/img/c/bfcdfe2303ea5ebc8d2d176fec614927e7c2f4a0.webp" group-title="FOOTBALL", Brentford vs. Crystal Palace [Server 2]
+#EXTINF:-1 tvg-logo="https://sportsbite.org/img/c/fef82e01b031246e67207ef022092df176de2eb7.webp" group-title="FOOTBALL", Toulouse vs. Angers [Server 2]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://sportsbite.org/
-https://embed.sportsbite.org/k/sASd-CvceXSFkl9uVgsnNcEaG-15sxBFa42SrAEUWNaESAs3yjg
+https://embed.sportsbite.org/k/wpkph1MBxzoTJkfDZ5x1tSJ5IKP9xG7mJsuG1Admtm35xYBWvlg
 
-#EXTINF:-1 tvg-logo="https://sportsbite.org/img/c/8cbf6eb6c7c55674148372f32454fd4ee06eb7d9.webp" group-title="FOOTBALL", Levante vs. Valencia
+#EXTINF:-1 tvg-logo="https://sportsbite.org/img/c/48ebb135d32d5c5d108fbe6939ba9b8ce7a37bc9.webp" group-title="FOOTBALL", AS Monaco vs. Nice [Server 1]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://sportsbite.org/
-https://embed.sportsbite.org/k/f-pt7Sf9543IeK6H5KZDhikch4UQVQ4ngh1MWlnI47HoXyIcm0Q
+https://embed.sportsbite.org/k/TvhOGXbxUFrim8Idzh8Dca03E_kRfwzHon7GTbYMCJc1YZLm884
+
+#EXTINF:-1 tvg-logo="https://sportsbite.org/img/c/48ebb135d32d5c5d108fbe6939ba9b8ce7a37bc9.webp" group-title="FOOTBALL", AS Monaco vs. Nice [Server 2]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://sportsbite.org/
+https://embed.sportsbite.org/k/fQvpZqdNukzBzYryGDcjgKd9tVnezexbTl93skM6DEYsbxdOtco
+
+#EXTINF:-1 tvg-logo="https://sportsbite.org/img/c/cb48afc9d46ee841bed7dd3782c524ef6213decf.webp" group-title="FOOTBALL", Troyes vs. Stade Rennais
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://sportsbite.org/
+https://embed.sportsbite.org/k/ZpeK_I8D4cvK0AkJWHXmIvFwMrlsQGJnXi45xFZyeUZKghIwCJE
 
