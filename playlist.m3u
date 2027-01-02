@@ -1,31 +1,41 @@
 #EXTM3U
 #PLAYLIST: PPV Sports Live
-# Auto-generated: 2027-01-01 23:04 UTC
+# Auto-generated: 2027-01-02 00:54 UTC
 # Sources: ppv.st, sportsbite.org
 # Ad-free playlist
-
-#EXTINF:-1 tvg-logo="https://sportsbite.org/img/c/b69fe9e7592371c62f921e4f3059b3f63b8ca5db.webp" group-title="HOCKEY", New Jersey Devils vs. Anaheim Ducks
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://sportsbite.org/
-https://embed.sportsbite.org/k/0wdqC2VJuRr0b1Vmxf3EMUc39hz-uwxzQgylm5qqHpyRrnQz5-4
-
-#EXTINF:-1 tvg-logo="https://sportsbite.org/img/c/1608a98d6c10bd31070ef8a9ba93fbb87e3ddc57.webp" group-title="AMERICAN-FOOTBALL", BYU Cougars vs Georgia Bulldogs
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://sportsbite.org/
-https://embed.sportsbite.org/k/k8OLD87oH1q-phgmqMRn63MPrVE0ZjVL5csU4lIquq72dW8oqgw
-
-#EXTINF:-1 tvg-logo="https://sportsbite.org/img/c/2688d89e40c7c45f0397c685d233d7be533ea2b0.webp" group-title="HOCKEY", Philadelphia Flyers vs. San Jose Sharks
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://sportsbite.org/
-https://embed.sportsbite.org/k/URtrQi0eowLlIWeQ5Q44bZpXXPj459O1nlAXPQ_gTC3CzUC9s7w
-
-#EXTINF:-1 tvg-logo="https://sportsbite.org/img/c/57e7c4348be87e7e903b5a05a2475858c4558132.webp" group-title="BASKETBALL", San Antonio Spurs vs. Washington Wizards
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://sportsbite.org/
-https://embed.sportsbite.org/k/wv5D1YFtEaPcXmkXtwL2T3X-3GFFSy_Ouou6rduAoUy04Ls2sHY
 
 #EXTINF:-1 tvg-logo="https://sportsbite.org/img/c/5a1d3def60e29e09ce14d3f654cb4dd92a552044.webp" group-title="HOCKEY", Minnesota Wild vs. Pittsburgh Penguins
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://sportsbite.org/
 https://embed.sportsbite.org/k/ZAURK2uKz3jLP_HyZ2LyKWVeQWETl4e2951S7UkGsof4ZKOIkCQ
+
+#EXTINF:-1 tvg-logo="https://sportsbite.org/img/c/9e9cbe5bb6f892e4f302f161d518305d2643721c.webp" group-title="BASKETBALL", Orlando Magic vs. Detroit Pistons [Server 1]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://sportsbite.org/
+https://embed.sportsbite.org/k/LqOIsveh2ssdo8OAEqiPP6KQBMZC4EsQPiEsYgjMu98QzJK7gD0
+
+#EXTINF:-1 tvg-logo="https://sportsbite.org/img/c/9e9cbe5bb6f892e4f302f161d518305d2643721c.webp" group-title="BASKETBALL", Orlando Magic vs. Detroit Pistons [Server 2]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://sportsbite.org/
+https://embed.sportsbite.org/k/Z2TIojl972uVK1tcdQkpvqd2kLyMA31XpyyheMxv6tT2PQVVodE
+
+#EXTINF:-1 tvg-logo="https://sportsbite.org/img/c/bf75926cfbfa11200c75ad1753c9ad105935acdb.webp" group-title="BASKETBALL", LA Clippers vs. Toronto Raptors [Server 1]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://sportsbite.org/
+https://embed.sportsbite.org/k/4vTb_WWDn7brzT74LVDthcwAcJEiBxt2UlWw1K_P-Dzd3w9B27o
+
+#EXTINF:-1 tvg-logo="https://sportsbite.org/img/c/bf75926cfbfa11200c75ad1753c9ad105935acdb.webp" group-title="BASKETBALL", LA Clippers vs. Toronto Raptors [Server 2]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://sportsbite.org/
+https://embed.sportsbite.org/k/5C9rJ6C56vOdf_vtggRa-D1rPGe35RF-I81jbCmGfk83pbQMv7g
+
+#EXTINF:-1 tvg-logo="https://sportsbite.org/img/c/cbf7eb5f44015df67293f800758b5b22062df283.webp" group-title="BASKETBALL", Philadelphia 76ers vs. Milwaukee Bucks [Server 1]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://sportsbite.org/
+https://embed.sportsbite.org/k/aMUvdP2heeQEQ5FThtLoYLELTKaOWkcZGndmNIhE4OFL_aTI-sw
+
+#EXTINF:-1 tvg-logo="https://sportsbite.org/assets/wwe-logo.png" group-title="FIGHTING", WWE Friday Night Smackdown
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://sportsbite.org/
+https://embed.sportsbite.org/k/Nnb_uuTk5YxUaICbvVaDHFjq3Y0P9TI87BCUNuBBEMNkNWE8p4c
 
